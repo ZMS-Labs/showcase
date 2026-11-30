@@ -11,7 +11,7 @@ This folder is the published source of my site at <https://sternone.net/>. Comme
 - [Work](https://sternone.net/#independent): the retained independent projects.
 - [About](https://sternone.net/about.html), including [how I work with AI tools](https://sternone.net/about.html#how-i-work).
 - [Sources and records](https://sternone.net/evidence.html): the status key and table, credits and licenses.
-- Case studies: [Interleaf](https://sternone.net/case-studies/interleaf/) (with its [drafting-check replay](https://sternone.net/case-studies/interleaf/recorded-checks/)), [SaveBench](https://sternone.net/case-studies/savebench/) and [Epistemic Skills](https://sternone.net/case-studies/epistemic-skills/).
+- Case studies: [SaveBench](https://sternone.net/case-studies/savebench/) and [Epistemic Skills](https://sternone.net/case-studies/epistemic-skills/).
 
 ## Maintain
 

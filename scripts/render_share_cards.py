@@ -66,7 +66,6 @@ cards = {
     'og-default': frame(default, bg='paper'),
     'og-savebench': project('SaveBench', 'Can an AI build a factory that actually runs?', 'Game film, November 2026', img('savebench/film/opus-milestone-1-1-poster.jpg')),
     'og-oni-bench': project('ONI Bench', 'Can an AI keep a colony alive?', 'Recorded experiment, real game runs', img('oni-bench/progress-curve.png')),
-    'og-interleaf': project('Interleaf', 'A contract workstation that keeps the question next to the words.', 'Archived prototype, made-up content', img('interleaf/matter-map.png')),
     'og-epistemic-skills': project('Epistemic Skills', 'Teaching AI agents to check their own work.', 'Recorded check',
         panel('<span class="kicker" style="margin:0">First publication of this showcase · September 19, 2026</span>' + TILES +
               '<div class="tiles-caption" style="max-width:none;margin-top:6px"><span><b>14 of 28</b>didn&#39;t match before the fix</span><span><b>28 of 28</b>matched after</span></div>')),
