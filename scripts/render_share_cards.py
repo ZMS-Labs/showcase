@@ -50,10 +50,10 @@ stat = lambda big, small, first=False: (
     '<div style="font-size:17px;color:#62615b;margin-top:4px">' + small + '</div></div>')
 
 default = ('<div style="position:absolute;inset:64px 64px 56px;display:flex;flex-direction:column">'
-           '<span class="kicker" style="margin:0">Commercial counsel and legal operations</span>'
+           '<span class="kicker" style="margin:0">Principal Legal Solutions Architect at iManage</span>'
            '<div style="font-size:176px;font-weight:680;font-stretch:80%;letter-spacing:-.045em;line-height:.86;margin-top:22px;margin-left:-6px">Zach Stern</div>'
            '<div style="font-size:32px;line-height:1.3;letter-spacing:-.012em;margin-top:30px;max-width:34ch;color:#2c2c29">'
-           'Building at ZMS Labs.</div>'
+           'Independent work at ZMS Labs.</div>'
            '<div style="margin-top:auto;display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid #121212">'
            + stat('Nearly 10 years', 'In-house at Dovenmuehle', True)
            + stat('7 years', 'Attorney at Tishler &amp; Wald')

@@ -3,11 +3,11 @@
   <img src="assets/zms-labs.svg" alt="ZMS Labs. What I've been building with AI, and how it's actually going." width="1280">
 </picture>
 
-# Zach Stern: Commercial counsel and legal operations. Building at ZMS Labs.
+# Zach Stern: Principal Legal Solutions Architect at iManage. Independent work at ZMS Labs.
 
 This repository is the source of my site, [sternone.net](https://sternone.net/).
 
-Commercial counsel and legal operations. Building at ZMS Labs. For nearly ten years I was the primary in-house lawyer for Dovenmuehle's purchasing-side commercial and technology agreements, and before that I spent seven years as an attorney at Tishler &amp; Wald in commercial financing and litigation. I turn contract terms into decisions a business can act on, and I build the processes that make the next agreement easier.
+I joined iManage in November 2026 as a Principal Legal Solutions Architect. ZMS Labs is my independent work and is not affiliated with iManage. For nearly ten years I was the primary in-house lawyer for Dovenmuehle's purchasing-side commercial and technology agreements, and before that I spent seven years as an attorney at Tishler &amp; Wald in commercial financing and litigation. I turn contract terms into decisions a business can act on, and I build the processes that make the next agreement easier.
 
 ZMS Labs is the name I use for my independent projects. AI tools write the code. I decide what each project is for and check what comes back.
 
