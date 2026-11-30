@@ -25,13 +25,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 1655,
-      "sha256": "af47b4a306be0148d76111d46642335d1e6cb160c30b2d4d0887ce3444076740"
+      "bytes": 1499,
+      "sha256": "6ff7f75f0931024201c9c5d98c7cbb205b3cad5543448756f618a3e346b341f7"
     },
     {
       "path": "about.html",
-      "bytes": 10959,
-      "sha256": "ad366ce9fb53476907c028351392a3677bccd8297c8b0e21256d6aa282971636"
+      "bytes": 10666,
+      "sha256": "3d5928bb8ac79e600b8f0e43a5d5fb932a1517ee356cc2ad6970b85d27024cbd"
     },
     {
       "path": "assets/about/zach-stern-276.jpg",
@@ -84,44 +84,9 @@
       "sha256": "9ef83f866b7bb081be5395b279c3588d7b7d2066dc127c7e6e8bcd452c77532d"
     },
     {
-      "path": "assets/interleaf/hallmark-assay-vocabulary.png",
-      "bytes": 198339,
-      "sha256": "c4b6b5aaf90e08e33cf7312d8ac3e8717b289d27bec65a44e2bf18062c78c0ce"
-    },
-    {
-      "path": "assets/interleaf/hallmark-chip-and-detail.png",
-      "bytes": 227460,
-      "sha256": "fd8d9e84bda18accb17536b995a31e187507d62f25b5deeb0dede177a22cefab"
-    },
-    {
-      "path": "assets/interleaf/hallmark-fineness-ladder.png",
-      "bytes": 340352,
-      "sha256": "ba42cb6a1e89887d0a79afb93355bc512a4a3e1ce91b1f1fc4953e14fe4b78ed"
-    },
-    {
-      "path": "assets/interleaf/interleaf-prototype-walkthrough.webm",
-      "bytes": 3102722,
-      "sha256": "cc30ff77ae08f8aa9c16ab26384f75ae2d7ec5a08ecc92bf147729cc5325e689"
-    },
-    {
-      "path": "assets/interleaf/matter-map.png",
-      "bytes": 657861,
-      "sha256": "06d41b3186bf251a67d2b524686b775c22d7df1bd96145c1d6abbe8fea184d73"
-    },
-    {
-      "path": "assets/interleaf/walkthrough.en.vtt",
-      "bytes": 620,
-      "sha256": "46b3d357e2b488ac8c84014534ad56065a103cd1a44d156edf40b00320785b70"
-    },
-    {
-      "path": "assets/interleaf/workstation.png",
-      "bytes": 625808,
-      "sha256": "37056f7fd8b4495f3f6ab5bb002bd4eb1c1c973ecef22eda439e719d19eca32a"
-    },
-    {
       "path": "assets/manifest.json",
-      "bytes": 100827,
-      "sha256": "e5f45400508070f299bf2378a2649b3a70b90ca51153828725873a5fa6930fac"
+      "bytes": 97036,
+      "sha256": "b1c1aeb9ec5355dd95bca5dcabe38a0399b56ee954668d3a6a7342ed57cf2d63"
     },
     {
       "path": "assets/og/og-default.png",
@@ -132,11 +97,6 @@
       "path": "assets/og/og-epistemic-skills.png",
       "bytes": 55784,
       "sha256": "16466963908df1af23a5de186e4ed8d7a92791114dd0723bbcba090918c74b46"
-    },
-    {
-      "path": "assets/og/og-interleaf.png",
-      "bytes": 161405,
-      "sha256": "dad98f8d1dab8649e0959770ce795215ff5821122613c2ca1de5f2d7948be7dc"
     },
     {
       "path": "assets/og/og-oni-bench.png",
@@ -625,8 +585,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/data.js",
-      "bytes": 364523,
-      "sha256": "0b742de2716c456ede4e7c3c9502bdac44388741b8664958e08464a077a6ec1f"
+      "bytes": 364850,
+      "sha256": "62c8b86d8bb3bddfe5c0ad0236d0362ca73c224e8a674a0bd8c7215ef01ba7cb"
     },
     {
       "path": "assets/savebench/walkthrough/init.js",
@@ -1055,8 +1015,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-20/transcript.txt",
-      "bytes": 3746,
-      "sha256": "c36b5ca6aa7188891e396f1d87924de764d77af580ce5dd404d583f5a7f19614"
+      "bytes": 3744,
+      "sha256": "e41b1bb5b98f3cbab27ea2ffe3dfd084673a16fb3aa47f72ac7a49195c6109c2"
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-21/img/MinerMk1.png",
@@ -1071,7 +1031,7 @@
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-21/transcript.txt",
       "bytes": 2741,
-      "sha256": "f6655d0213feda30a6fb0dfca764da024a6e8cc2b405085fba7505e3c4d3e69a"
+      "sha256": "7d6ea0f47759c840160a12cec6f1d2a78c50891b0b4f6915ebf914881d8f4a43"
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-23/img/MinerMk1.png",
@@ -1330,53 +1290,13 @@
     },
     {
       "path": "case-studies/epistemic-skills/index.html",
-      "bytes": 22241,
-      "sha256": "25ef40e37ce841a4af21599632fe226d2a5abf53a18d269a0022c051b0be0dca"
+      "bytes": 21906,
+      "sha256": "9802d927ac66f3799d0023956ce9112ef73a4d2aeada822e1dbb920a06b79090"
     },
     {
       "path": "case-studies/epistemic-skills/publication-case.json",
       "bytes": 1237,
       "sha256": "7cf6c97d83c6cd7f87afd1419b594014214dd8bfbae9497e442b0ada68a5093e"
-    },
-    {
-      "path": "case-studies/interleaf/design-research.json",
-      "bytes": 3812,
-      "sha256": "58088f4e01d3666c7aa24c9dcc39704cdf87fcabc8dea9c2d1786c2b90a02117"
-    },
-    {
-      "path": "case-studies/interleaf/hallmark-design.json",
-      "bytes": 1193,
-      "sha256": "fcd051e730b0213ec871f1c924d480896fd289e7a9762e658fe7de4d2d68bb5e"
-    },
-    {
-      "path": "case-studies/interleaf/index.html",
-      "bytes": 21492,
-      "sha256": "7405877f172e05b8543788693b983403d8dbe686ace83a6bbaf629877754f8d8"
-    },
-    {
-      "path": "case-studies/interleaf/recorded-checks/case-data.js",
-      "bytes": 4026,
-      "sha256": "9f2d1f32e095200cd7b38d3619ca1ec51c918f315fffa4954cde0d543b695afd"
-    },
-    {
-      "path": "case-studies/interleaf/recorded-checks/case-study.js",
-      "bytes": 3299,
-      "sha256": "56d9a9301f39d3777dad07cb21d0213f42e787a27e02daab308d751575a8cafd"
-    },
-    {
-      "path": "case-studies/interleaf/recorded-checks/evidence/recorded-checks.json",
-      "bytes": 6250,
-      "sha256": "e97113dd20ebde5c2bc350b5a462c4a829ed082d3ec00f6d73c9c59e2e31885f"
-    },
-    {
-      "path": "case-studies/interleaf/recorded-checks/evidence/verification.json",
-      "bytes": 2077,
-      "sha256": "8d76df502f30c8e06f167d5c37f414aadb568b14f01839934885133743fef2b4"
-    },
-    {
-      "path": "case-studies/interleaf/recorded-checks/index.html",
-      "bytes": 17582,
-      "sha256": "c0e5984f35a11ff0ae88f513cd6abed0696a7f9095bad98440b36fd0b97dd1ff"
     },
     {
       "path": "case-studies/oni-bench/index.html",
@@ -1515,8 +1435,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 312352,
-      "sha256": "7227554e1a957ef7ffae4bf99da6a861cec027a17d606e412763f6e64bbfbdcb"
+      "bytes": 312353,
+      "sha256": "4d63fa73bb6175e59c6732affad364f3ac67444fe176d03981e6f8f42ad5d495"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1525,8 +1445,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 53590,
-      "sha256": "080956b8a52a87d8c3ad619e21bff214f41ca316c06f72e0a88319a2cfc19f0f"
+      "bytes": 53584,
+      "sha256": "8e49bee4741f4c1f3260d47d9359bc9c6d205c18c190d2acb449236394484deb"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
@@ -1675,8 +1595,8 @@
     },
     {
       "path": "evidence.html",
-      "bytes": 9346,
-      "sha256": "4f0ded53c3ebc56ce9183d44cdbd4ecefa0324ba8b9d212408d3d61d019f1c24"
+      "bytes": 8754,
+      "sha256": "2310096bddb628cc60a7a2f4081da23e5a10176fb52731f6c2ebe4b39efcb871"
     },
     {
       "path": "how-my-use-of-ai-grew.html",
@@ -1685,8 +1605,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 20272,
-      "sha256": "6562f2a2bddca818e28c4368af7cc46c3148a33fc87387de1714fbfd2c81e00d"
+      "bytes": 18914,
+      "sha256": "d98161fcb953dbd2e01a649b91747eaf415896906520f60292a34fc1ddda83ab"
     },
     {
       "path": "more-work.html",
@@ -1700,8 +1620,8 @@
     },
     {
       "path": "site.css",
-      "bytes": 43486,
-      "sha256": "af0e7f048b835ef455c080ee0d456bfd6d8d7e5cee4737ffb9f10d80e124651e"
+      "bytes": 43468,
+      "sha256": "368f8afb8d1ad30dcb97b8f295c53c87c3fca6cb868f88d4197773f1310a027c"
     },
     {
       "path": "site.js",
@@ -1710,8 +1630,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 5019,
-      "sha256": "915201bf9bc13292ffdd21510fd8ea1ce48be2999bdf58763cbdc82cd1f10a9d"
+      "bytes": 4807,
+      "sha256": "5652e61400b86afcd0df459eca3774e0c7b68009490f2f8c91a16275f7a65d24"
     },
     {
       "path": "walkthroughs.js",

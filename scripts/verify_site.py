@@ -79,14 +79,6 @@ for name in moved:
   if kept.is_file() and kept.suffix!='.html':
    twin=new/kept.relative_to(old)
    assert twin.is_file() and twin.read_bytes()==kept.read_bytes(),(str(kept.relative_to(root)),'differs from',str(twin.relative_to(root)) if twin.is_file() else 'missing')
-# The Interleaf receipt records the evidence file's SHA-256 over the bytes the site serves. It has to
-# equal both the file itself and the site's checksum list, so the two records cannot drift apart.
-evidence=root/'case-studies/interleaf/recorded-checks/evidence'
-checksums={name:digest for digest,name in (line.split('  ',1) for line in (root/'SHA256SUMS.txt').read_text(encoding='utf-8').splitlines() if line)}
-receipt_digest=json.loads((evidence/'verification.json').read_text(encoding='utf-8')).get('served_bytes_sha256')
-served_digest=hashlib.sha256((evidence/'recorded-checks.json').read_bytes()).hexdigest()
-listed_digest=checksums.get((evidence/'recorded-checks.json').relative_to(root).as_posix())
-assert receipt_digest==served_digest==listed_digest,{'verification.json served_bytes_sha256':receipt_digest,'recorded-checks.json':served_digest,'SHA256SUMS.txt':listed_digest}
 # A typographic quote inside <pre> or <code> breaks a command someone copies into a shell.
 class CodeText(HTMLParser):
  def __init__(self):super().__init__();self.depth=0;self.parts=[]
@@ -133,8 +125,8 @@ wording=hits(re.compile(r'with\s+AI\s+assistance|\b(?:most|much|nearly\s+all|alm
 
 # The retained case studies remain in this order; other home summaries have no links.
 # A case study that is not listed here, or a link to one, is a problem to fix before publishing.
-ORDER=('interleaf','savebench','epistemic-skills','oni-bench')
-FEATURED=ORDER[:3]
+ORDER=('savebench','epistemic-skills','oni-bench')
+FEATURED=ORDER[:2]
 VOID={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
 HEADINGS=('h1','h2','h3','h4','h5','h6')
 class Tree(HTMLParser):
@@ -249,7 +241,7 @@ MOTION_STATE='''()=>({motion:document.documentElement.classList.contains('js-mot
  step:getComputedStyle(document.querySelector('.js-story .story-step h3')).transitionDuration,
  pressed:document.querySelector('.motion-toggle').getAttribute('aria-pressed'),disabled:document.querySelector('.motion-toggle').disabled})'''
 if args.static_only:
- print(json.dumps({'static_checks':'passed','pages':len(pages),'local_links':'passed','receipt_hash':'passed','curly_quotes_in_code':0,'approved_punctuation_matches':len(dashes),**{k:len(v) for k,v in problems.items()},'ready_to_publish':not any(problems.values())},indent=2));raise SystemExit(0)
+ print(json.dumps({'static_checks':'passed','pages':len(pages),'local_links':'passed','curly_quotes_in_code':0,'approved_punctuation_matches':len(dashes),**{k:len(v) for k,v in problems.items()},'ready_to_publish':not any(problems.values())},indent=2));raise SystemExit(0)
 from playwright.sync_api import sync_playwright
 with sync_playwright() as p:
  browser=p.chromium.launch(headless=True,executable_path=args.browser_executable)
@@ -367,12 +359,6 @@ with sync_playwright() as p:
    if path.parent.name=='epistemic-skills' and page.locator('[data-method]').count():
     page.get_by_role('button',name='Verify a change',exact=True).click();assert page.locator('#method-name').inner_text()=='Did It Land'
     b=page.get_by_role('button',name='Examine a decision',exact=True);b.focus();page.keyboard.press('Enter');assert page.locator('#method-name').inner_text()=='Perspective / Gauntlet';assert b.get_attribute('aria-pressed')=='true'
-   elif path.parent.name=='interleaf' and page.locator('.design-view').count():
-    page.get_by_role('button',name='Document workstation',exact=True).click();assert page.locator('.design-screen').first.get_attribute('src').endswith('workstation.png')
-    assert page.locator('.design-view [data-full-resolution]').first.get_attribute('href').endswith('workstation.png')
-    b=page.get_by_role('button',name='Expand design view',exact=True)
-    if b.is_visible():b.click();assert page.locator('dialog').is_visible();assert page.locator('[data-dialog-original]').get_attribute('href').endswith('workstation.png');page.keyboard.press('Escape');assert not page.locator('dialog').is_visible();assert b.evaluate('(e)=>e===document.activeElement')
-    else:assert width<1000,(path.name,width,'Expand design view is missing on desktop')
    elif path.parent.name=='krewcible' and page.locator('.design-view').count():
     page.get_by_role('button',name='Initial state',exact=True).click();assert page.locator('.design-screen').first.get_attribute('src').endswith('comparison.png');assert page.locator('.design-view [data-full-resolution]').first.get_attribute('href').endswith('comparison.png');assert 'four applied traits' in page.locator('.view-caption').first.inner_text()
     page.get_by_role('button',name='After changes',exact=True).click();assert page.locator('.design-screen').first.get_attribute('src').endswith('workspace.png');assert page.locator('.design-view [data-full-resolution]').first.get_attribute('href').endswith('workspace.png');assert 'arcane bearing removed' in page.locator('.view-caption').first.inner_text()
@@ -439,7 +425,7 @@ with sync_playwright() as p:
    assert seen==[expected[i] for i in order],(path.relative_to(root).as_posix(),'motion '+setting,'the story picture does not follow the scrolled step',seen)
    regression['story_scroll_checks']+=1
   page.locator('.motion-toggle').click()
- page.goto(destination(root/'case-studies/interleaf/index.html'),wait_until='load')
+ page.goto(destination(root/'index.html'),wait_until='load')
  page.evaluate('()=>{try{localStorage.removeItem("motion")}catch{}}');page.reload(wait_until='load')
  state=page.evaluate(MOTION_STATE);assert state['motion'] and state['scroll']=='smooth' and state['step']!='0s' and state['pressed']=='false',('motion is on by default',state)
  page.locator('.motion-toggle').click()
@@ -450,7 +436,7 @@ with sync_playwright() as p:
  state=page.evaluate(MOTION_STATE);assert state['motion'] and state['scroll']=='smooth' and state['step']!='0s',('the footer switch turns motion back on',state)
  motion.close()
  reduced=browser.new_context(offline=not bool(args.base_url),reduced_motion='reduce');page=reduced.new_page()
- page.goto(destination(root/'case-studies/interleaf/index.html'),wait_until='load')
+ page.goto(destination(root/'index.html'),wait_until='load')
  state=page.evaluate(MOTION_STATE);assert not state['motion'] and state['scroll']=='auto' and state['step']=='0s' and state['disabled'],('the system setting turns motion off and disables the switch',state)
  reduced.close()
  regression['motion_switch_checks']=5
@@ -480,7 +466,7 @@ with sync_playwright() as p:
     slug=PurePosixPath(asset['path']).parts[-2]
     assert slug not in recordings,('duplicate recording slug',slug)
     recordings[slug]=(asset['duration_seconds'],asset['dimensions'][0])
-  cue_pins={'interleaf':6,'savebench':9}
+  cue_pins={'savebench':9}
   assert set(recordings)==set(cue_pins),{'missing_recordings':sorted(set(cue_pins)-set(recordings)),'unexpected_recordings':sorted(set(recordings)-set(cue_pins))}
   media_checks=0
   for slug,(expected_duration,expected_width) in recordings.items():
@@ -523,4 +509,4 @@ with sync_playwright() as p:
 assert not errors,errors
 assert not remote,remote
 
-print(json.dumps({'page_viewport_checks':len(checks),'local_links':'passed','video_playback_checks':media_checks,'interactions':f'existing controls, walkthroughs, galleries, no-JS fallback, transcripts and {media_checks} HTTP video/text-track playback checks passed',**modes,**regression,'javascript_errors':len(errors),'external_requests':len(remote),'interleaf_receipt':'served-bytes digest matches the file and SHA256SUMS.txt','curly_quotes_in_code':0,'text_files_scanned':f'{len(texts)} {scan_scope}',**{k:len(v) for k,v in problems.items()},'ready_to_publish':not any(problems.values())},indent=2))
+print(json.dumps({'page_viewport_checks':len(checks),'local_links':'passed','video_playback_checks':media_checks,'interactions':f'existing controls, walkthroughs, galleries, no-JS fallback, transcripts and {media_checks} HTTP video/text-track playback checks passed',**modes,**regression,'javascript_errors':len(errors),'external_requests':len(remote),'curly_quotes_in_code':0,'text_files_scanned':f'{len(texts)} {scan_scope}',**{k:len(v) for k,v in problems.items()},'ready_to_publish':not any(problems.values())},indent=2))
