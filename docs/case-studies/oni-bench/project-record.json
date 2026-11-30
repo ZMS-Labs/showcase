@@ -1,39 +1,38 @@
 {
   "project": "ONI Bench",
-  "as_of": "2026-11-28T13:48:00Z",
+  "as_of": "2026-11-29T13:47:26Z",
   "status_label": "Recorded experiment",
   "summary": "A live-play benchmark: an AI plays Oxygen Not Included one move per turn through a program inside the game, and a milestone counts only when that program reads it from game state.",
   "shown": [
     {
       "asset": "case-studies/oni-bench/runs.json",
       "kind": "Recorded experiment",
-      "data": "11 runs in 17 sittings, from the run host's job reports (ZMS-Labs/oni-bench@oni-relay at 78acb758e1ddf42f163f48043d24622ce5a0a841)"
+      "data": "11 runs in 19 sittings, from the run host's job reports (ZMS-Labs/oni-bench@oni-relay at 7c15884445bb229b2c6a2e3f412cb078609c7c0c)"
     }
   ],
   "best_result": {
-    "milestone": "G4",
-    "name": "Breathable base",
+    "milestone": "G14",
+    "name": "Water closed",
     "of": 21,
-    "model": "Claude Opus 5.5 and GPT-6.2 Astra",
+    "model": "GPT-6.2 Astra",
     "models": [
-      "Claude Opus 5.5",
       "GPT-6.2 Astra"
     ],
-    "counted_runs": 5
+    "counted_runs": 2
   },
   "ranking": [
     {
-      "a": "Claude Opus 5.5",
-      "b": "GPT-6.2 Astra",
+      "a": "GPT-6.2 Astra",
+      "b": "Claude Opus 5.5",
       "verdict": "tied"
     },
     {
-      "a": "Claude Opus 5.5",
+      "a": "GPT-6.2 Astra",
       "b": "Claude Fable 5.2",
       "verdict": "pilot"
     },
     {
-      "a": "GPT-6.2 Astra",
+      "a": "Claude Opus 5.5",
       "b": "Claude Fable 5.2",
       "verdict": "pilot"
     }
