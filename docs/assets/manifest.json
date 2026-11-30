@@ -97,7 +97,7 @@
       "bytes": 322778,
       "kind": "Original interface prototype with synthetic fixture and explicitly omitted game artwork",
       "source_revision": "58cfbde8be41600d27a7198e0f491a48645e3e14",
-      "claim_boundary": "Selecting older A1 restores its diagram and retained result. A2’s later fixture success does not overwrite the earlier shortfall. These displayed measurements are synthetic.",
+      "claim_boundary": "Selecting older A1 restores its diagram and retained result. A2\u2019s later fixture success does not overwrite the earlier shortfall. These displayed measurements are synthetic.",
       "dimensions": [
         1600,
         1100
@@ -129,13 +129,13 @@
     },
     {
       "path": "assets/og/og-default.png",
-      "sha256": "3318395f8e5a4ac6de402e06253cd002b0567fda2209c0750ebe9f2835f63eed",
-      "bytes": 46140,
+      "sha256": "8994b17e0581e9e453a9a2c41dc60520ccadc4c35878a50cd31834624fde99c6",
+      "bytes": 48389,
       "dimensions": [
         1200,
         630
       ],
-      "kind": "Link-preview share card: Zach Stern, commercial counsel and legal operations; building at ZMS Labs.",
+      "kind": "Link-preview share card: name, current role and independent work, rendered from the site stylesheet and local font.",
       "source": "Rendered for the site from HTML using the site stylesheet and Archivo",
       "claim_boundary": "Identity card; the facts match the home page and About"
     },
