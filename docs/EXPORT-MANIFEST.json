@@ -86,7 +86,7 @@
     {
       "path": "assets/manifest.json",
       "bytes": 97052,
-      "sha256": "8b2352150ce8de57aa9b7cb7d5c0963b44a1a665bdb7b3a4f6d2db35a49410f5"
+      "sha256": "035941d9b6b74aede70f6706075966dbcba1628263647d5c94892d4b8e77d8d5"
     },
     {
       "path": "assets/og/og-default.png",
@@ -580,13 +580,13 @@
     },
     {
       "path": "assets/savebench/walkthrough/current-frame.jpg",
-      "bytes": 286674,
-      "sha256": "68b9d4534b2c5b011ebd7a30d576dcb12ccad9f96b78205495dd0557e099878e"
+      "bytes": 286598,
+      "sha256": "05cb43d666849973b186f5a4dba96d64c270643b1d0662085a5c7445c78f9ef4"
     },
     {
       "path": "assets/savebench/walkthrough/data.js",
-      "bytes": 365711,
-      "sha256": "29520a8042ce60cb91920c2f0a4ff9db56e12783df2e6753334f49797dac5a0d"
+      "bytes": 367352,
+      "sha256": "f78f6ca2c91cd8f74a6bb728186838ceb7479e877469a9abf55160d52d863587"
     },
     {
       "path": "assets/savebench/walkthrough/init.js",
@@ -595,8 +595,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/progress.css",
-      "bytes": 7423,
-      "sha256": "9beb1b9d7507a5b45ac7a60c67d977eaca235d4d32fbae6d4e7ba04f95e59e66"
+      "bytes": 7563,
+      "sha256": "f615206963a5d6998a322cf2671781e3a8ac1adbf2247fcab9542f22b90be4ba"
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-10-27/img/ConstructorMk1.png",
@@ -1280,13 +1280,13 @@
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-28/transcript.txt",
-      "bytes": 1354,
-      "sha256": "d2670c1b149e32c91e55eae727fc5bf80542253601a42c8dae67832212d242d9"
+      "bytes": 1898,
+      "sha256": "bcc2d5c501d4af96203ae07ee5c9e10be5d1c64bda0917abd232c2d99e38b354"
     },
     {
       "path": "assets/savebench/walkthrough/walkthrough.js",
-      "bytes": 106155,
-      "sha256": "d4d5382e280be6f29afa398c42e643701020e070e1e8cb9450f8eff6d5d3d4f2"
+      "bytes": 106159,
+      "sha256": "eeecf2e6ca9293a2642153b1716c5b494f6fea9f0dcbac1e8f5122e72ac7f921"
     },
     {
       "path": "case-studies/epistemic-skills/index.html",
@@ -1450,8 +1450,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 316574,
-      "sha256": "8fff98393e35286ff89786158dc7ae6fd80a3f89e17d5f65313982dab66e8f0d"
+      "bytes": 317689,
+      "sha256": "de9b717d6b7f939bec1b01a336cd79b704f4b776ed42830f5821f43d03ff5f4c"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1460,8 +1460,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 61771,
-      "sha256": "d67833cd57722531581eac9f0050d171f22ddfeac5f247478e3ef8abc531ddb0"
+      "bytes": 64774,
+      "sha256": "59325b9b5368c81df7458f600ea747644eb3357caca26568054055e0bd93b4be"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
@@ -1520,8 +1520,8 @@
     },
     {
       "path": "case-studies/savebench/runs/marathons.html",
-      "bytes": 20273,
-      "sha256": "f57abdca719fe2ddc372201c6777c75b4cca2dc0b06c4d8f84ac272198c7531f"
+      "bytes": 20299,
+      "sha256": "50be8e78d5da88f1b25acacea695858e2fe6b623734e5909309185845beea242"
     },
     {
       "path": "case-studies/savebench/runs/neon-marathon-c-20261125T003501Z.html",
