@@ -585,8 +585,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/data.js",
-      "bytes": 367352,
-      "sha256": "f78f6ca2c91cd8f74a6bb728186838ceb7479e877469a9abf55160d52d863587"
+      "bytes": 367869,
+      "sha256": "d616b29f48dab7e568a97b2fb326956fe24a913d7c39d36ca633c006d837a0b2"
     },
     {
       "path": "assets/savebench/walkthrough/init.js",
@@ -1280,8 +1280,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-28/transcript.txt",
-      "bytes": 1898,
-      "sha256": "bcc2d5c501d4af96203ae07ee5c9e10be5d1c64bda0917abd232c2d99e38b354"
+      "bytes": 1960,
+      "sha256": "e8c335696693135b941f94e771d851795b63ed142737f3252ae6a5e948c0f4a1"
     },
     {
       "path": "assets/savebench/walkthrough/walkthrough.js",
@@ -1450,8 +1450,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 317689,
-      "sha256": "de9b717d6b7f939bec1b01a336cd79b704f4b776ed42830f5821f43d03ff5f4c"
+      "bytes": 317966,
+      "sha256": "0a2436babae6e25c64a10e6e7accda27d3a84122bed546d45e9ea1aafd66a7c7"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1460,8 +1460,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 64904,
-      "sha256": "6e91873962e06b0b4e55356aeffb6ff840203cec17fa5c914236162470c0824c"
+      "bytes": 68444,
+      "sha256": "2da56160a6f60d796ef197041d79b64a28488b3386b6d0b68507ec32c7fec852"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
