@@ -1475,13 +1475,13 @@
     },
     {
       "path": "case-studies/savebench/runs/argon-marathon-d-20261127T214501Z.html",
-      "bytes": 173367,
-      "sha256": "6e0bd892d96fa3d72e010dec97a91358a017c1840f09d315821b4a5701260c9a"
+      "bytes": 173590,
+      "sha256": "11da52135c920f41372d0ea7ffda5e4e13aa6a445c067f57acf2f6a6951fb13f"
     },
     {
       "path": "case-studies/savebench/runs/argon-marathon-d-20261129T211502Z.html",
-      "bytes": 174381,
-      "sha256": "09a4e365e50413a2ec83398edacf224c2b5b945ed52384d35a8c3e32b9164e88"
+      "bytes": 174324,
+      "sha256": "ad03d3977cf7269ca890ff24d26979641200dab1ea79abcfa688f298cb65734d"
     },
     {
       "path": "case-studies/savebench/runs/argon-marathon-e-20261124T225501Z.html",
