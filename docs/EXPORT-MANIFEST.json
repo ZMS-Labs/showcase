@@ -595,8 +595,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/progress.css",
-      "bytes": 7381,
-      "sha256": "f6a740c01b9a5e751d8bdf7c1d3fca3cc0dd9259f24ff29c123808ca1dde3614"
+      "bytes": 7423,
+      "sha256": "9beb1b9d7507a5b45ac7a60c67d977eaca235d4d32fbae6d4e7ba04f95e59e66"
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-10-27/img/ConstructorMk1.png",
@@ -1460,8 +1460,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 61828,
-      "sha256": "562c128d6bd89589b214433b5aa45f0352cd0c6b3774ff54bf11a6fb169fa89e"
+      "bytes": 61846,
+      "sha256": "f2c7776ab1f019af95e4e07bf76d178add9b085bed38a5d0664ebd357569921f"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
