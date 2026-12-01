@@ -1480,8 +1480,8 @@
     },
     {
       "path": "case-studies/savebench/runs/argon-marathon-d-20261129T211502Z.html",
-      "bytes": 169893,
-      "sha256": "e5aaff0112ef696d3a1963551c1a54b417137a4b415641e800f0cbb576c66fd7"
+      "bytes": 174381,
+      "sha256": "09a4e365e50413a2ec83398edacf224c2b5b945ed52384d35a8c3e32b9164e88"
     },
     {
       "path": "case-studies/savebench/runs/argon-marathon-e-20261124T225501Z.html",
