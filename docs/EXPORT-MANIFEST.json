@@ -585,8 +585,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/data.js",
-      "bytes": 365656,
-      "sha256": "94a3e90641e2dc27ea1f0bf97d5bf8d24e91d2f4f71163bfcc962f4186c24794"
+      "bytes": 365711,
+      "sha256": "29520a8042ce60cb91920c2f0a4ff9db56e12783df2e6753334f49797dac5a0d"
     },
     {
       "path": "assets/savebench/walkthrough/init.js",
@@ -1280,8 +1280,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-28/transcript.txt",
-      "bytes": 1312,
-      "sha256": "24b04e2d6906671367c675dcb19bcb4dedf562856791e2272dd465ce3d46a531"
+      "bytes": 1354,
+      "sha256": "d2670c1b149e32c91e55eae727fc5bf80542253601a42c8dae67832212d242d9"
     },
     {
       "path": "assets/savebench/walkthrough/walkthrough.js",
@@ -1450,8 +1450,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 316480,
-      "sha256": "06521f94d2029c6f37d5849ca5deb30df120c59b7645d01c588c068e28d557de"
+      "bytes": 316574,
+      "sha256": "8fff98393e35286ff89786158dc7ae6fd80a3f89e17d5f65313982dab66e8f0d"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1460,8 +1460,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 61846,
-      "sha256": "f2c7776ab1f019af95e4e07bf76d178add9b085bed38a5d0664ebd357569921f"
+      "bytes": 61771,
+      "sha256": "d67833cd57722531581eac9f0050d171f22ddfeac5f247478e3ef8abc531ddb0"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
@@ -1520,8 +1520,8 @@
     },
     {
       "path": "case-studies/savebench/runs/marathons.html",
-      "bytes": 20255,
-      "sha256": "5f5cfa7fef913a86fc1f88a3f5dec821f764c1e78715509347f82bfd4a0333f2"
+      "bytes": 20273,
+      "sha256": "f57abdca719fe2ddc372201c6777c75b4cca2dc0b06c4d8f84ac272198c7531f"
     },
     {
       "path": "case-studies/savebench/runs/neon-marathon-c-20261125T003501Z.html",
