@@ -617,13 +617,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-app
     let fac=null;
     if(story.factory&&story.factory.events&&story.factory.events.length){
       const fs=el('section','sst-fac');fs.setAttribute('aria-labelledby','sst-fac-h');
-      const fh=el('h2',null,'The factory it built');fh.id='sst-fac-h';
+      const fh=el('h2',null,story.continued?'The factory in this world':'The factory it built');fh.id='sst-fac-h';
       const fsum=el('p','sst-fac-sum');
       const fbox=el('div','sst-fac-box');
       const facMore=toggle('facnote','sst-more','How to read this drawing');
       fs.append(fh,fsum,el('p','sst-fac-swipe','Swipe sideways to see the whole factory.'),fbox,facMore);
       facMore.append(el('p','sst-fac-note','Every building the AI placed and every belt it laid (arrows point the way the belt carries), from the run’s record, as they stood after the reply shown. '
-        +'Columns group machines by job, not by where they stood in the world. New this reply: orange outline. Burners and power poles are counted, not drawn.'));
+        +'Columns group machines by job, not by where they stood in the world. New this reply: orange outline. Burners and power poles are counted, not drawn. Splitters and mergers are drawn as the belts they join.'
+        +(story.continued?' This world was continued: what the earlier segment left standing is drawn from the start.':'')));
       root.append(fs);
       fac={fsum,fbox};
     }
