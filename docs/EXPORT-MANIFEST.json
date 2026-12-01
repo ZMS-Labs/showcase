@@ -1465,8 +1465,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 317966,
-      "sha256": "0a2436babae6e25c64a10e6e7accda27d3a84122bed546d45e9ea1aafd66a7c7"
+      "bytes": 319079,
+      "sha256": "893f13363f4ee3d28c43b0e5e665764b2780d653f669a65cd8b4722a8068dc5c"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1475,8 +1475,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 68444,
-      "sha256": "2da56160a6f60d796ef197041d79b64a28488b3386b6d0b68507ec32c7fec852"
+      "bytes": 68616,
+      "sha256": "8f823164caafa13cc5ff3144ac2730759eb55ad5880345104855ba4a809c954b"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
