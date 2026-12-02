@@ -85,8 +85,8 @@
     },
     {
       "path": "assets/manifest.json",
-      "bytes": 111014,
-      "sha256": "5044c82867f1278d3ae1b780f34d569c13c3983c26ab3facd7ce71fe18eaf21e"
+      "bytes": 118016,
+      "sha256": "683f329eb0d45a7263e66e2504dd0cd3ab364fc916fd2acdff480f0e28907668"
     },
     {
       "path": "assets/og/og-default.png",
@@ -605,13 +605,13 @@
     },
     {
       "path": "assets/savebench/walkthrough/current-frame.jpg",
-      "bytes": 89852,
-      "sha256": "544ab4c65d7ec2eb38697a58f7be90bf977431250d6538629fcd95db1aa82c78"
+      "bytes": 67020,
+      "sha256": "1b57fdf7e3e5840b5953ff24c8ff42d519b54b597ed1e6b5fb2034817748c93e"
     },
     {
       "path": "assets/savebench/walkthrough/data.js",
-      "bytes": 394952,
-      "sha256": "309d86c5cb45fb20eda5739da789a1dd094de451a67a120c322339ad65b0eee9"
+      "bytes": 400509,
+      "sha256": "58b3c869c52d59fa17583d5fc89160651c07d993d4d1ecbf1305073e35aa5c34"
     },
     {
       "path": "assets/savebench/walkthrough/init.js",
@@ -1439,6 +1439,71 @@
       "sha256": "c2cb2ab506e8496ef81849779ab0fae7fefd75a2df8bc9840483207f3f0353f6"
     },
     {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/film/neon-v38.mp4",
+      "bytes": 4589834,
+      "sha256": "94e1f1db694f46980e1b1eb3586a91f01a34de0cd55208ee1880d30e9c37ce44"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/film/open1201.mp4",
+      "bytes": 1019169,
+      "sha256": "4056253eab078c66abe3e31848ab588f5ba3121ce93d85d2fd2502bd5b244e23"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/film/script-v92c2.mp4",
+      "bytes": 2566855,
+      "sha256": "1b7321ab90fe86f43166795df0fecc27c1ee67a98d90c7138d047d88aefb28d6"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/ConstructorMk1.png",
+      "bytes": 29778,
+      "sha256": "3cd16b4dc0aa41a7a63b0803feeb77d4d013462d5458eb32f15a8e81710cb3f8"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/ConveyorAttachmentSplitter.png",
+      "bytes": 33135,
+      "sha256": "c744194a9337f02037eabde3c84d5b3655f67234e4463e37c27047d0e40268ad"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/MinerMk1.png",
+      "bytes": 23957,
+      "sha256": "744b47850024adaca19435c8a82d3280687be992dc0558be95976099f204cd42"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/SmelterMk1.png",
+      "bytes": 30206,
+      "sha256": "7c562b3f19e2622d37cc2201bee63cd1fa9a21e7b39251f4a8b88c4afdea1f84"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/StorageContainerMk1.png",
+      "bytes": 29086,
+      "sha256": "c8e3db545004d3a311250d1bd1bfb929d741e1a750a76c5acddc0bafd2f288be"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/film-neon.jpg",
+      "bytes": 172820,
+      "sha256": "6ab130561bc20efa2b2927aca3c99461c90369121e5c9c2a56e9b0d3a5e9593b"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/film-open.jpg",
+      "bytes": 159894,
+      "sha256": "d1e190059b658e7845b97d9183ec7d7023dc3a1022fb7d932f72288150fb0ac6"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/film-script.jpg",
+      "bytes": 140473,
+      "sha256": "036c002c01ece2062ac685311807dd0cfab50465871f8aa6f03d867d1a2cd584"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/img/world.jpg",
+      "bytes": 575534,
+      "sha256": "5e78402f98f4d62182b2a88b6f66ba8b7e40b951e0910d766489425768337cea"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-12-01/transcript.txt",
+      "bytes": 1101,
+      "sha256": "eb82ad759f12ec24126e6e5d30d8808b1347aef87637a7713b48eefaea764b92"
+    },
+    {
       "path": "assets/savebench/walkthrough/walkthrough.js",
       "bytes": 108081,
       "sha256": "f67c31e2c8d7226ade6a2e780586e2ebe3719b99a3548d1cd88483d5dd0865b6"
@@ -1650,8 +1715,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 324990,
-      "sha256": "3b3661b4a5da2ad787e3139be3605f13280d9ea6bb051c51337b014f172cfe69"
+      "bytes": 328549,
+      "sha256": "a8a5468ccfa0384567ba9eae98fb025ae49a4e8095e54bf8c530c1b29eda6b20"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1660,8 +1725,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 69106,
-      "sha256": "0f00c8de431df0d829c12f797b668a50804e1c3f62a875beb3ac7b8e0d3c7c97"
+      "bytes": 69633,
+      "sha256": "10967c8408d4aac695ed1d4377bd7696c935a62271a2d2a3181ee45b60b9c6cc"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
@@ -1830,8 +1895,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 19154,
-      "sha256": "bbe60b88e36417c66cb97f95dd9f2a32503b81ea528b2b4e5840eb116e273456"
+      "bytes": 19022,
+      "sha256": "01a4cf3c72deb67d2548e3a81f922d1bdb70187e0da54564f5b0b296cb0000de"
     },
     {
       "path": "more-work.html",
