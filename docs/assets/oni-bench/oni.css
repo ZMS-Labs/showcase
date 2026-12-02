@@ -110,3 +110,6 @@ a.ob-sq:hover,a.ob-sq:focus-visible{outline:3px solid var(--ink);outline-offset:
 .ob-sm-data{margin-top:18px;font-size:15px}
 .ob-sm-data summary{cursor:pointer;font-weight:600;color:var(--ink-2);min-height:28px}
 .ob-sm-data .table-scroll{margin-top:10px}
+.ob-film{margin:0 0 clamp(18px,2.4vw,28px)}
+.ob-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:calc(var(--radius) - 4px)}
+.ob-film figcaption{margin-top:12px}
