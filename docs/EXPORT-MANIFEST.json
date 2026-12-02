@@ -85,8 +85,8 @@
     },
     {
       "path": "assets/manifest.json",
-      "bytes": 97052,
-      "sha256": "54dff6394f07e433449e3f8acaaaefb7986e423672fde8cd3392d3efe49ddfe8"
+      "bytes": 111014,
+      "sha256": "7fff31b595f1bdbd68d651acec34aa3b98157509fbcd741d6e475dc90979fe49"
     },
     {
       "path": "assets/og/og-default.png",
@@ -580,13 +580,13 @@
     },
     {
       "path": "assets/savebench/walkthrough/current-frame.jpg",
-      "bytes": 286598,
-      "sha256": "05cb43d666849973b186f5a4dba96d64c270643b1d0662085a5c7445c78f9ef4"
+      "bytes": 89852,
+      "sha256": "544ab4c65d7ec2eb38697a58f7be90bf977431250d6538629fcd95db1aa82c78"
     },
     {
       "path": "assets/savebench/walkthrough/data.js",
-      "bytes": 367925,
-      "sha256": "6592e90a265894ba61fe89d0874114b8daf5afef7c1b89debeff8c82ae8859b8"
+      "bytes": 394952,
+      "sha256": "309d86c5cb45fb20eda5739da789a1dd094de451a67a120c322339ad65b0eee9"
     },
     {
       "path": "assets/savebench/walkthrough/init.js",
@@ -1284,9 +1284,139 @@
       "sha256": "e8c335696693135b941f94e771d851795b63ed142737f3252ae6a5e948c0f4a1"
     },
     {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/film/argon-live.mp4",
+      "bytes": 2782841,
+      "sha256": "07b0e9b7be23add3383d5467ef9b2d4d1bdd25f44cb17bc1045c79a17f5e213f"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/film/neon-end.mp4",
+      "bytes": 5467030,
+      "sha256": "c8166fcc14a65e806f62d6972b1c55448a8fbf1099b67df752c48e14d1298a1f"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/film/open1129.mp4",
+      "bytes": 1319510,
+      "sha256": "4e9401c017d9457a8d3a8123c0a4d3942756373d3e80237a5d3c8822d5f7970a"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/ConstructorMk1.png",
+      "bytes": 29778,
+      "sha256": "3cd16b4dc0aa41a7a63b0803feeb77d4d013462d5458eb32f15a8e81710cb3f8"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/ConveyorAttachmentSplitter.png",
+      "bytes": 33135,
+      "sha256": "c744194a9337f02037eabde3c84d5b3655f67234e4463e37c27047d0e40268ad"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/MinerMk1.png",
+      "bytes": 23957,
+      "sha256": "744b47850024adaca19435c8a82d3280687be992dc0558be95976099f204cd42"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/SmelterMk1.png",
+      "bytes": 30206,
+      "sha256": "7c562b3f19e2622d37cc2201bee63cd1fa9a21e7b39251f4a8b88c4afdea1f84"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/StorageContainerMk1.png",
+      "bytes": 29086,
+      "sha256": "c8e3db545004d3a311250d1bd1bfb929d741e1a750a76c5acddc0bafd2f288be"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/film-argon.jpg",
+      "bytes": 171573,
+      "sha256": "97ad2ba1e1052f4148c1279a83546f4bb2904f900646931ba14f649df407ebd5"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/film-neon.jpg",
+      "bytes": 189843,
+      "sha256": "36afbb668fb220b805789d516cbda422fdfe8b97bec6d81e4c71909ea6b594db"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/film-open.jpg",
+      "bytes": 173048,
+      "sha256": "6d4e8d62f559bbcd7fefd4a4f9b59dce44c49cce2d886af2834d95605eaa42b9"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/img/world.jpg",
+      "bytes": 575534,
+      "sha256": "5e78402f98f4d62182b2a88b6f66ba8b7e40b951e0910d766489425768337cea"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-29/transcript.txt",
+      "bytes": 1370,
+      "sha256": "1733dc31ab77bdbe1529355767297de3f9ba29780ac47443e55e700d45e1b86d"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/film/open1130.mp4",
+      "bytes": 1212527,
+      "sha256": "e90d2505a41d7dc6244acaaa26898e23686b3257b199b0e51de01b968729506a"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/film/script-power.mp4",
+      "bytes": 3078502,
+      "sha256": "b9f96e0c10686744990ea4edfe3cc94001b7fa89d7916e82a8547344f97dcd4d"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/film/sol-end.mp4",
+      "bytes": 4883640,
+      "sha256": "0b993ccd446d36c2ca27e131645096156b190828f5b7c1d5def336020ab2162a"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/ConstructorMk1.png",
+      "bytes": 29778,
+      "sha256": "3cd16b4dc0aa41a7a63b0803feeb77d4d013462d5458eb32f15a8e81710cb3f8"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/ConveyorAttachmentSplitter.png",
+      "bytes": 33135,
+      "sha256": "c744194a9337f02037eabde3c84d5b3655f67234e4463e37c27047d0e40268ad"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/MinerMk1.png",
+      "bytes": 23957,
+      "sha256": "744b47850024adaca19435c8a82d3280687be992dc0558be95976099f204cd42"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/SmelterMk1.png",
+      "bytes": 30206,
+      "sha256": "7c562b3f19e2622d37cc2201bee63cd1fa9a21e7b39251f4a8b88c4afdea1f84"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/StorageContainerMk1.png",
+      "bytes": 29086,
+      "sha256": "c8e3db545004d3a311250d1bd1bfb929d741e1a750a76c5acddc0bafd2f288be"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/film-open.jpg",
+      "bytes": 152268,
+      "sha256": "967c90af140741462bb5d5d4988c8473c7bbd35560a254b92c163c7b6699c6c0"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/film-script.jpg",
+      "bytes": 138039,
+      "sha256": "1c22657d9b456aa47957bced3be56f5e6b149be6522470b2851dcc85d7d288ae"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/film-sol.jpg",
+      "bytes": 177545,
+      "sha256": "0e88b2eeacaa8ed577e1a1e245c563eccf5e8e5e1094cfc7fc5f06b831f444d2"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/img/world.jpg",
+      "bytes": 575534,
+      "sha256": "5e78402f98f4d62182b2a88b6f66ba8b7e40b951e0910d766489425768337cea"
+    },
+    {
+      "path": "assets/savebench/walkthrough/versions/2026-11-30/transcript.txt",
+      "bytes": 1224,
+      "sha256": "c2cb2ab506e8496ef81849779ab0fae7fefd75a2df8bc9840483207f3f0353f6"
+    },
+    {
       "path": "assets/savebench/walkthrough/walkthrough.js",
-      "bytes": 106159,
-      "sha256": "eeecf2e6ca9293a2642153b1716c5b494f6fea9f0dcbac1e8f5122e72ac7f921"
+      "bytes": 108081,
+      "sha256": "f67c31e2c8d7226ade6a2e780586e2ebe3719b99a3548d1cd88483d5dd0865b6"
     },
     {
       "path": "case-studies/epistemic-skills/index.html",
@@ -1465,8 +1595,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 319805,
-      "sha256": "b26ab6a32b5897a65bc143b4a0f0ad1925a1329248d557bc963f79b048c27d04"
+      "bytes": 324990,
+      "sha256": "3b3661b4a5da2ad787e3139be3605f13280d9ea6bb051c51337b014f172cfe69"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1475,8 +1605,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 68974,
-      "sha256": "e7d1b2f03abfd95b46cd1e01eaa8ff74ed9894e76b0a5a2016f06ca9cc5193f9"
+      "bytes": 69106,
+      "sha256": "0f00c8de431df0d829c12f797b668a50804e1c3f62a875beb3ac7b8e0d3c7c97"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
@@ -1645,8 +1775,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 19035,
-      "sha256": "0b083d3ee320116959e62cc6296d9bfb7bb483fc4393c69ded5c0676603741df"
+      "bytes": 19154,
+      "sha256": "bbe60b88e36417c66cb97f95dd9f2a32503b81ea528b2b4e5840eb116e273456"
     },
     {
       "path": "more-work.html",

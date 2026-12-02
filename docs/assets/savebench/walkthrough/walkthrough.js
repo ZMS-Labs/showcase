@@ -626,7 +626,7 @@ ENG.v2 = function (x, IM, data, ctl) {
 ENG.v3 = function (x, IM, data, ctl) {
   const D = data.map || {};
   const KC = { M:'#fa8c3c', S:'#f2c14e', C:'#38bdf8', A:'#c4b5fd', F:'#f472b6', B:'#8b93a1', G:'#a3e635', K:'#ff8a7a', P:'#4b5563', J:'#7ddc9a', W:'#60a5fa', H:'#f4f1ea', E:'#f4f1ea', X:'#8b93a1' };
-  const KN = { M:'Miner', S:'Smelter', C:'Constructor', A:'Assembler', F:'Foundry', B:'Storage', G:'Biomass Burner', K:'Coal Generator', J:'Splitter or Merger', W:'Water Extractor', H:'HUB', P:'Power pole' };
+  const KN = { M:'Miner', S:'Smelter', C:'Constructor', A:'Assembler', F:'Foundry', B:'Storage', G:'Biomass Burner', K:'Coal Generator', J:'Splitter or Merger', W:'Water Extractor', H:'HUB', P:'Power pole', X:'Workshop' };
   const ICO = { M:'MinerMk1', S:'SmelterMk1', C:'ConstructorMk1', B:'StorageContainerMk1', J:'ConveyorAttachmentSplitter' };
   const SIZE = { M:9, S:9, C:8, A:11, F:11, B:6, G:7, K:12, P:2.2, J:5, W:9, H:12, E:16, X:8 };
   function rr(X, Y, w, h, r, fill, stroke, lw = 1) { x.beginPath(); x.roundRect(X, Y, w, h, r); if (fill) { x.fillStyle = fill; x.fill(); } if (stroke) { x.lineWidth = lw; x.strokeStyle = stroke; x.stroke(); } }
@@ -693,17 +693,18 @@ ENG.v3 = function (x, IM, data, ctl) {
   }
   function atlas(sc, u) {
     const L = sc.t1 - sc.t0, ctr = D.center || [1650, 2780];
-    const cam = camAt([{ t: 0, cx: 1700, cy: 2760, z: 1.05 }, { t: 3, cx: ctr[0], cy: ctr[1], z: 2.1 }, { t: L - 6, cx: ctr[0] + 30, cy: ctr[1] - 10, z: 2.4 }, { t: L - 1, cx: 1950, cy: 2720, z: 1.4 }, { t: L, cx: 1960, cy: 2720, z: 1.38 }], u);
+    const zz = sc.zoom || 2.1, ec = sc.noScript ? [ctr[0] + 40, ctr[1] - 12] : [1950, 2720];
+    const cam = camAt([{ t: 0, cx: 1700, cy: 2760, z: 1.05 }, { t: 3, cx: ctr[0], cy: ctr[1], z: zz }, { t: L - 6, cx: ctr[0] + 30, cy: ctr[1] - 10, z: zz * 1.14 }, { t: L - 1, cx: ec[0], cy: ec[1], z: sc.noScript ? zz * 1.22 : 1.4 }, { t: L, cx: ec[0] + 10, cy: ec[1], z: sc.noScript ? zz * 1.24 : 1.38 }], u);
     mapBg(cam, .55);
     const runs = D.runs || []; const n = runs.length; const t0 = 2, span = 8;
     let shown = 0, bld = 0;
-    runs.forEach((r, i) => { const ti = t0 + i / Math.max(1, n - 1) * span; if (u < ti) return; shown++; bld += r.b.length; const fresh = 1 - seg(u, ti, ti + 1.2); x.save(); if (fresh > 0) { x.globalCompositeOperation = 'lighter'; } plot(cam, r.b, ti, u, .5, { alpha: .35 + .65 * fresh, scale: 1.25 }); x.restore(); });
+    runs.forEach((r, i) => { const ti = t0 + i / Math.max(1, n - 1) * span; if (u < ti) return; shown++; const nb = r.b.filter(p => p[3] !== 0), ob = r.b.filter(p => p[3] === 0); bld += sc.noScript ? nb.length : r.b.length; const fresh = 1 - seg(u, ti, ti + 1.2); if (ob.length) plot(cam, ob, ti, u, .3, { alpha: .16, scale: sc.noScript ? clamp(cam.z / 1.8, 1.1, 2.6) : 1.1 }); x.save(); if (fresh > 0) { x.globalCompositeOperation = 'lighter'; } plot(cam, nb, ti, u, .5, { alpha: .35 + .65 * fresh, scale: sc.noScript ? clamp(cam.z / 1.6, 1.25, 3) : 1.25 }); x.restore(); });
     // the script's base, outlined
-    A(seg(u, L - 5.5, L - 4.5), () => { plot(cam, D.script || [], L - 5.5, u, 1.2, { scale: 1.5 }); const p = S(cam, [2400, 2690]); x.strokeStyle = C.or; x.setLineDash([8, 8]); x.lineWidth = 2; x.beginPath(); x.arc(p[0], p[1], 90, 0, 7); x.stroke(); x.setLineDash([]); tx('THE SCRIPT’S COAL PLANT', p[0] - 100, p[1] - 110, `700 17px ${FM}`, C.or); });
+    if (!sc.noScript) A(seg(u, L - 5.5, L - 4.5), () => { plot(cam, D.script || [], L - 5.5, u, 1.2, { scale: 1.5 }); const p = S(cam, [2400, 2690]); x.strokeStyle = C.or; x.setLineDash([8, 8]); x.lineWidth = 2; x.beginPath(); x.arc(p[0], p[1], 90, 0, 7); x.stroke(); x.setLineDash([]); tx('THE SCRIPT’S COAL PLANT', p[0] - 100, p[1] - 110, `700 17px ${FM}`, C.or); });
     vignette(.55);
     headline(sc.eyebrow, sc.head, u);
     // counters
-    A(seg(u, 1.6, 2.2), () => { rr(72, 168, 420, 128, 16, C.pn, C.ln); tx('AI RUNS PLOTTED', 100, 210, `700 15px ${FM}`, C.mu); tx(String(shown), 100, 270, `800 56px ${FH}`, C.tx); tx('BUILDINGS', 290, 210, `700 15px ${FM}`, C.mu); tx(bld.toLocaleString('en-US'), 290, 270, `800 56px ${FH}`, C.tx); });
+    A(seg(u, 1.6, 2.2), () => { rr(72, 168, 420, 128, 16, C.pn, C.ln); tx('AI RUNS PLOTTED', 100, 210, `700 15px ${FM}`, C.mu); tx(String(shown), 100, 270, `800 56px ${FH}`, C.tx); tx(sc.bLabel || 'BUILDINGS', 290, 210, `700 15px ${FM}`, C.mu); tx(bld.toLocaleString('en-US'), 290, 270, `800 56px ${FH}`, C.tx); });
     legend(W - 372, 168, ['M', 'S', 'C', 'A', 'F', 'K', 'G', 'B', 'J'], seg(u, 3, 3.6) * (1 - seg(u, L - 6.5, L - 5.8)));
     caption(sc.note, u, 2);
   }
@@ -711,9 +712,9 @@ ENG.v3 = function (x, IM, data, ctl) {
     const L = sc.t1 - sc.t0; bgPanel3();
     headline(sc.eyebrow, sc.head, u);
     // chart
-    const X0 = 140, Y0 = 860, CW = 1080, CH = 560, TMAX = 150, tp = lerp(0, TMAX, eo(seg(u, 1.5, 11.5)));
+    const X0 = 140, Y0 = 860, CW = 1080, CH = 560, TMAX = sc.tmax || 150, YM = sc.ymax || 3, tp = lerp(0, TMAX, eo(seg(u, 1.5, 11.5)));
     A(seg(u, .6, 1.2), () => {
-      x.strokeStyle = C.ln; x.lineWidth = 1; for (let m = 0; m <= 3; m++) { const Y = Y0 - m / 3 * CH; x.beginPath(); x.moveTo(X0, Y); x.lineTo(X0 + CW, Y); x.stroke(); tx(String(m), X0 - 20, Y + 6, `600 16px ${FM}`, C.mu, 'right'); }
+      x.strokeStyle = C.ln; x.lineWidth = 1; for (let m = 0; m <= YM; m++) { const Y = Y0 - m / YM * CH; x.beginPath(); x.moveTo(X0, Y); x.lineTo(X0 + CW, Y); x.stroke(); tx(String(m), X0 - 20, Y + 6, `600 16px ${FM}`, C.mu, 'right'); }
       for (let t = 0; t <= TMAX; t += 25) { const X = X0 + t / TMAX * CW; tx(String(t), X, Y0 + 32, `600 15px ${FM}`, C.mu, 'center'); }
       tx('TURN', X0 + CW, Y0 + 62, `700 14px ${FM}`, C.mu, 'right'); tx('MILESTONES BOUGHT', X0, Y0 - CH - 22, `700 14px ${FM}`, C.mu);
       // playhead
@@ -722,18 +723,18 @@ ENG.v3 = function (x, IM, data, ctl) {
     (sc.runs || []).forEach((r, ri) => { const col = C[r.col];
       const pts = [[0, 0]]; r.buys.forEach((b, j) => { pts.push([b.t, j]); pts.push([b.t, j + 1]); }); pts.push([r.end, r.buys.length]);
       x.save(); x.lineWidth = 5; x.strokeStyle = col; x.shadowColor = col; x.shadowBlur = 14; x.beginPath(); let last = null;
-      for (let i = 0; i < pts.length; i++) { const [t, m] = pts[i]; const tt = Math.min(t, tp); const X = X0 + tt / TMAX * CW, Y = Y0 - m / 3 * CH - ri * 4; if (i === 0) x.moveTo(X, Y); else x.lineTo(X, Y); last = [X, Y]; if (t > tp) break; }
+      for (let i = 0; i < pts.length; i++) { const [t, m] = pts[i]; const tt = Math.min(t, tp); const X = X0 + tt / TMAX * CW, Y = Y0 - m / YM * CH - ri * 4; if (i === 0) x.moveTo(X, Y); else x.lineTo(X, Y); last = [X, Y]; if (t > tp) break; }
       x.stroke(); x.restore();
       if (last) { x.beginPath(); x.arc(last[0], last[1], 8, 0, 7); x.fillStyle = col; x.fill(); }
-      r.buys.forEach((b, j) => { if (tp < b.t) return; const k = back(seg(tp, b.t, b.t + 6)); const X = X0 + b.t / TMAX * CW, Y = Y0 - (j + 1) / 3 * CH - ri * 4; x.save(); x.translate(X + (ri - 1) * 4, Y - 30 - ri * 30); x.scale(k, k); pill(b.m, 0, -22, col, 'center', 15); x.restore(); });
-      if (tp >= r.end && r.endNote) A(seg(tp, r.end, r.end + 8), () => tx(r.endNote, X0 + r.end / TMAX * CW + 16, Y0 - r.buys.length / 3 * CH + 34 + ri * 26, `600 15px ${FM}`, col));
+      r.buys.forEach((b, j) => { if (tp < b.t) return; const k = back(seg(tp, b.t, b.t + 6)); const X = X0 + b.t / TMAX * CW, Y = Y0 - (j + 1) / YM * CH - ri * 4; x.save(); x.translate(X + (ri - 1) * 4, Y - 30 - ri * (YM > 4 ? 22 : 30)); x.scale(k, k); pill(b.m, 0, -22, col, 'center', 15); x.restore(); });
+      if (tp >= r.end && r.endNote) A(seg(tp, r.end, r.end + 8), () => tx(r.endNote, X0 + r.end / TMAX * CW + 16, Y0 - r.buys.length / YM * CH + 34 + ri * 26, `600 15px ${FM}`, col));
     });
     // key with badges
     A(seg(u, 1, 1.6), () => (sc.runs || []).forEach((r, i) => { const Y = 196 + i * 58; badge(1300, Y, r.letter, C[r.col], 38); tx(r.name, 1352, Y + 27, `800 26px ${FH}`, C.tx); tx(r.sum, 1352, Y + 52, `600 15px ${FM}`, C.mu); }));
     // mini factory maps, what each one built, at their game coordinates
     const MW = 176, MH = 230; (sc.runs || []).forEach((r, i) => { const MX = 1300 + i * (MW + 14), MY = 420; const kA = seg(u, 12, 12.6); A(kA, () => { rr(MX, MY, MW, MH, 12, '#101217', C[r.col], 1.5); x.save(); x.beginPath(); x.roundRect(MX, MY, MW, MH, 12); x.clip(); const run = (D.runs || []).find(q => q.id === r.id); if (run) { const xs = run.b.map(p => p[1]), ys = run.b.map(p => p[2]); const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2, z = Math.min(MW / (Math.max(...xs) - Math.min(...xs) + 40), MH / (Math.max(...ys) - Math.min(...ys) + 40)); const cam = { cx, cy, z }; const ox = MX + MW / 2 - W / 2, oy = MY + MH / 2 - H / 2; x.translate(ox, oy); plot(cam, run.b, 12.2 + i * .3, u, 3, { scale: .9 }); } x.restore(); tx(r.letter + ' · ' + (run ? run.b.length : 0) + ' BUILDINGS', MX, MY + MH + 24, `700 13px ${FM}`, C[r.col]); }); });
     A(seg(u, 12.4, 13), () => tx('What each one built, as its run records place it. North is up.', 1300, 720, `500 16px ${FB}`, C.mu));
-    A(seg(u, 14, 14.6), () => { pill('NO WINNER IS DECLARED · ONE RUN EACH', 1300, 780, C.un, 'left', 16); wrap(sc.note, 1300, 860, 540, 30, `500 22px ${FB}`, '#dfe2e8'); });
+    A(seg(u, 14, 14.6), () => { pill(sc.verdict || 'NO WINNER IS DECLARED · ONE RUN EACH', 1300, 780, C.un, 'left', 16); wrap(sc.note, 1300, 860, 540, 30, `500 22px ${FB}`, '#dfe2e8'); });
   }
   function bgPanel3() { x.fillStyle = '#0d0f13'; x.fillRect(0, 0, W, H); const g = x.createRadialGradient(W * .3, H * .2, 50, W * .3, H * .2, W); g.addColorStop(0, 'rgba(250,140,60,.07)'); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H); vignette(.5); }
   function filmpower(sc, u) {
@@ -741,8 +742,10 @@ ENG.v3 = function (x, IM, data, ctl) {
     const v = ctl && ctl.vids && ctl.vids[sc.film], m = (v && v.readyState >= 2) ? v : IM[sc.poster];
     if (m) { const mw = m.videoWidth || m.width, mh = m.videoHeight || m.height, s = Math.max(W / mw, H / mh) * (1.04 + .06 * u / L); x.drawImage(m, (W - mw * s) / 2 - 20 * u / L, (H - mh * s) / 2, mw * s, mh * s); }
     x.fillStyle = 'rgba(11,12,15,.25)'; x.fillRect(0, 0, W, H); vignette(.75); bars(1);
-    pill(sc.filmTag, 72, 92, C.ok, 'left', 16); pill(sc.date, W - 72, 92, C.or, 'right', 16);
-    const cap = (sc.captions || []).filter(c => u >= c.t).pop(); if (cap) A(eo(seg(u, cap.t, cap.t + .4)), () => { const yy = wrap(cap.h, 72, H - 190, 1100, 50, `800 42px ${FH}`, C.tx); if (cap.sub) wrap(cap.sub, 72, yy + 44, 1100, 32, `500 24px ${FB}`, '#dfe2e8'); });
+    const cap = (sc.captions || []).filter(c => u >= c.t).pop(), tag = (sc.tags || []).filter(c => u >= c.t).pop();
+    pill(tag ? tag.s : sc.filmTag, 72, 92, C.ok, 'left', 16); if (sc.date) pill(sc.date, W - 72, 92, C.or, 'right', 16);
+    if (cap && (cap.d == null || u < cap.t + cap.d)) A(eo(seg(u, cap.t, cap.t + .4)) * (cap.d == null ? 1 : 1 - seg(u, cap.t + cap.d - .3, cap.t + cap.d)), () => { const Y0 = cap.q ? H - 250 : H - 190; const yy = wrap(cap.h, 72, Y0, 1100, 50, `800 42px ${FH}`, C.tx); let y2 = yy; if (cap.sub) y2 = wrap(cap.sub, 72, yy + 44, 1100, 32, `500 24px ${FB}`, '#dfe2e8');
+      if (cap.q) { const qy = (cap.sub ? y2 : yy) + 52; x.fillStyle = C.or; x.fillRect(72, qy - 26, 4, 60); tx('\u201c' + cap.q + '\u201d', 92, qy, `italic 500 26px ${FB}`, '#f4f1ea'); tx(cap.qs, 92, qy + 30, `700 14px ${FM}`, C.or); } });
     // power gauge: the third generator
     const g = sc.gauge; if (g) A(seg(u, g.t, g.t + .5), () => { const PX = W - 560, PY = 190, PW = 488, PH = 500; tx(g.note, PX + 28, PY + PH - 18, `500 15px ${FB}`, C.mu); rr(PX, PY, PW, PH, 18, 'rgba(13,15,19,.9)', C.pw, 1.5);
       rr(PX, PY, PW, PH, 18, 'rgba(13,15,19,.9)', C.pw, 1.5); tx(g.label, PX + 28, PY + 44, `700 15px ${FM}`, C.pw);
@@ -757,12 +760,13 @@ ENG.v3 = function (x, IM, data, ctl) {
     });
   }
   function scriptmap(sc, u) {
-    const L = sc.t1 - sc.t0, pts = D.script || []; const xs = pts.map(p => p[1]), ys = pts.map(p => p[2]);
-    const bx = [Math.min(...xs, D.copper[0]), Math.max(...xs, D.copper[0])], by = [Math.min(...ys, D.copper[1]), Math.max(...ys, D.copper[1])];
+    const L = sc.t1 - sc.t0, pts = D[sc.ptsKey || 'script'] || [], all = pts.concat(sc.newKey && D[sc.newKey] || []); const xs = all.map(p => p[1]), ys = all.map(p => p[2]), cu = sc.ptsKey ? null : D.copper;
+    const bx = cu ? [Math.min(...xs, cu[0]), Math.max(...xs, cu[0])] : [Math.min(...xs) - 30, Math.max(...xs) + 30], by = cu ? [Math.min(...ys, cu[1]), Math.max(...ys, cu[1])] : [Math.min(...ys) - 30, Math.max(...ys) + 30];
     const cx = (bx[0] + bx[1]) / 2, cy = (by[0] + by[1]) / 2, zf = Math.min(W * .78 / (bx[1] - bx[0]), H * .62 / (by[1] - by[0]));
     const F = sc.focus || [cx, cy, zf]; const cam = camAt([{ t: 0, cx, cy: cy + 40, z: zf * .8 }, { t: 2.4, cx, cy, z: zf }, { t: 4.2, cx: F[0], cy: F[1], z: F[2] }, { t: L, cx: F[0] + 12, cy: F[1] - 6, z: F[2] * 1.06 }], u);
     mapBg(cam, .62);
-    plot(cam, pts, .6, u, 1.6, { scale: clamp(cam.z / 1.1, 1.3, 4.2), icons: true });
+    plot(cam, pts, .6, u, 1.6, { scale: clamp(cam.z / 1.1, 1.3, 4.2), icons: true, alpha: sc.priorAlpha == null ? 1 : sc.priorAlpha });
+    if (sc.tint && sc.newKey && D[sc.newKey]) { const np = D[sc.newKey], t0 = sc.newAt || 4, kt = seg(u, t0, t0 + .6) * (1 - seg(u, t0 + (sc.newDur || 2) + 2.2, t0 + (sc.newDur || 2) + 3)); if (kt > 0) { const qx = np.map(p => S(cam, [p[1], p[2]])), mx = qx.reduce((a, q) => a + q[0], 0) / qx.length, my = qx.reduce((a, q) => a + q[1], 0) / qx.length, rad = Math.max(90, ...qx.map(q => Math.hypot(q[0] - mx, q[1] - my))) + 50; A(kt * .5, () => { const g = x.createRadialGradient(mx, my, rad * .2, mx, my, rad); g.addColorStop(0, 'rgba(125,220,154,.55)'); g.addColorStop(1, 'rgba(125,220,154,0)'); x.fillStyle = g; x.beginPath(); x.arc(mx, my, rad, 0, 7); x.fill(); }); } }
     if (sc.route && D[sc.route]) { // a belt route: drawn on, then items flow along it
       const rp = D[sc.route].map(p => S(cam, p)), segL = []; let tot = 0; for (let i = 1; i < rp.length; i++) { const l = Math.hypot(rp[i][0] - rp[i - 1][0], rp[i][1] - rp[i - 1][1]); segL.push(l); tot += l; }
       const at = d => { for (let i = 0; i < segL.length; i++) { if (d <= segL[i]) { const f = d / segL[i]; return [rp[i][0] + (rp[i + 1][0] - rp[i][0]) * f, rp[i][1] + (rp[i + 1][1] - rp[i][1]) * f]; } d -= segL[i]; } return rp[rp.length - 1]; };
@@ -781,7 +785,7 @@ ENG.v3 = function (x, IM, data, ctl) {
       const lx = p[0] + (c.dx || 50), ly = p[1] + (c.dy || -50); x.beginPath(); x.moveTo(p[0] + r * .7 * Math.sign(c.dx || 1), p[1] + r * .7 * Math.sign(c.dy || -1)); x.lineTo(lx, ly); x.stroke(); x.restore();
       x.save(); x.translate(lx, ly); x.scale(k, k); const w = Math.max(...[c.h, c.s || ''].map(s => { x.font = `800 24px ${FH}`; return x.measureText(s).width; })) + 36; const X0 = (c.dx || 50) < 0 ? -w : 0; rr(X0, -30, w, c.s ? 74 : 46, 12, 'rgba(13,15,19,.94)', col, 1.5); tx(c.h, X0 + 18, 2, `800 24px ${FH}`, C.tx); if (c.s) tx(c.s, X0 + 18, 32, `600 16px ${FB}`, C.mu); x.restore(); });
     vignette(.5); headline(sc.eyebrow, sc.head, u);
-    legend(W - 372, 168, ['M', 'S', 'C', 'A', 'F', 'K', 'W', 'B'], seg(u, 1.5, 2) * (sc.meter ? 1 - seg(u, sc.meter.t - .6, sc.meter.t) : 1));
+    legend(W - 372, 168, sc.legend || ['M', 'S', 'C', 'A', 'F', 'K', 'W', 'B'], seg(u, 1.5, 2) * (sc.meter ? 1 - seg(u, sc.meter.t - .6, sc.meter.t) : 1));
     if (sc.meter) { const m = sc.meter, PW = 600, PX = W - PW - 72, PY = 168, PH = 90 + m.rows.length * 112; const km = back(seg(u, m.t, m.t + .6));
       if (km > 0) { x.save(); x.globalAlpha *= seg(u, m.t, m.t + .3); x.translate(PX + PW, PY); x.scale(.92 + .08 * km, .92 + .08 * km); x.translate(-PW, 0);
         rr(0, 0, PW, PH, 18, 'rgba(13,15,19,.94)', C.or, 1.5); tx(m.label, 28, 46, `700 16px ${FM}`, C.or);
