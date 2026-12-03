@@ -440,8 +440,8 @@
     },
     {
       "path": "assets/oni-bench/progress-curve.png",
-      "sha256": "db63efd9c29fa1b0a830bd7c56ca316b603a51eea247a1fa2f6a18a727f681ed",
-      "bytes": 127863,
+      "sha256": "7ae739ee8719ab8bd6bb09a9854696959491176ab2ac9250d5362e4faa34ded8",
+      "bytes": 127860,
       "dimensions": [
         1980,
         1094
@@ -451,8 +451,8 @@
     },
     {
       "path": "assets/og/og-oni-bench.png",
-      "sha256": "1baeb055ee5ebab68972b588edf39b8a7e1469684059daa1bff25d5a1b590e19",
-      "bytes": 60719,
+      "sha256": "470b9a4265eea2f5ec71bb07b58227562a97e65dc0d4e7869397a181495a3439",
+      "bytes": 60662,
       "dimensions": [
         1200,
         630
