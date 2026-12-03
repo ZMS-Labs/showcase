@@ -86,7 +86,7 @@
     {
       "path": "assets/manifest.json",
       "bytes": 118016,
-      "sha256": "683f329eb0d45a7263e66e2504dd0cd3ab364fc916fd2acdff480f0e28907668"
+      "sha256": "a83ed79af6a8eccb90daf14c6a8857199504d08d4efe8d528b3f5092bb9a8706"
     },
     {
       "path": "assets/og/og-default.png",
@@ -100,8 +100,8 @@
     },
     {
       "path": "assets/og/og-oni-bench.png",
-      "bytes": 60719,
-      "sha256": "1baeb055ee5ebab68972b588edf39b8a7e1469684059daa1bff25d5a1b590e19"
+      "bytes": 60662,
+      "sha256": "470b9a4265eea2f5ec71bb07b58227562a97e65dc0d4e7869397a181495a3439"
     },
     {
       "path": "assets/og/og-savebench.png",
@@ -134,14 +134,24 @@
       "sha256": "1e3d52dae371005995cca7ca88446f380a27fa3476e8b9e29eb0a28ee3f5a613"
     },
     {
+      "path": "assets/oni-bench/film/20261203T005855Z.mp4",
+      "bytes": 13923349,
+      "sha256": "db31306eab09070215e629d5a41080ab8756a3eeef851cf5b9924ad8242ca88e"
+    },
+    {
+      "path": "assets/oni-bench/film/20261203T032956Z.mp4",
+      "bytes": 12914490,
+      "sha256": "db547597a4c0491660b5533be846e61948b02a5fe7695c0166a662ba87e603f2"
+    },
+    {
       "path": "assets/oni-bench/oni.css",
       "bytes": 9185,
       "sha256": "6dfd27e602c692f2a73d270bfaaeaed85aed08af806684d4abbae0e09f3a5a05"
     },
     {
       "path": "assets/oni-bench/progress-curve.png",
-      "bytes": 127863,
-      "sha256": "db63efd9c29fa1b0a830bd7c56ca316b603a51eea247a1fa2f6a18a727f681ed"
+      "bytes": 127860,
+      "sha256": "7ae739ee8719ab8bd6bb09a9854696959491176ab2ac9250d5362e4faa34ded8"
     },
     {
       "path": "assets/oni-bench/savebench-design/tokens.css",
@@ -1520,18 +1530,18 @@
     },
     {
       "path": "case-studies/oni-bench/index.html",
-      "bytes": 25691,
-      "sha256": "c5e20129a98e3b0647fdcff9e6e9b1b62583b6db2eeb8978b0274db454799799"
+      "bytes": 26102,
+      "sha256": "0ee3ff69ee2d3cffbdcfd304f2b73b79d4969c0ae59615825e2361b4ad72254c"
     },
     {
       "path": "case-studies/oni-bench/leaderboard.html",
-      "bytes": 18560,
-      "sha256": "032243f23f3b4badeed70d54abbc8dab9bdb098359bdfb3f39b79306c402906b"
+      "bytes": 18552,
+      "sha256": "c61cdec9fb49efcc8e2f4367656281f65ddd7fe959bf2f527717f670a8f2b5db"
     },
     {
       "path": "case-studies/oni-bench/project-record.json",
       "bytes": 1522,
-      "sha256": "5a3ad2c31a7307d08e7e199e2614824522f2ac0e828c397c3cbef3cca31eac81"
+      "sha256": "90b46f34334ad40c5ecf8b7a25e5f4e990e1a8e0179609c2c517e803adea21cc"
     },
     {
       "path": "case-studies/oni-bench/reports/2026-11-25.html",
@@ -1569,9 +1579,14 @@
       "sha256": "02522219cdeaa9c9b71e87413298272a005c8a7753fcfb462d91e1612818cef6"
     },
     {
+      "path": "case-studies/oni-bench/reports/2026-12-03.html",
+      "bytes": 24698,
+      "sha256": "a31ea91453343dcb9bb783356bc1adb841e2043aada71a2bd34b260202cc8208"
+    },
+    {
       "path": "case-studies/oni-bench/reports/index.html",
-      "bytes": 23635,
-      "sha256": "cb63db9218a2d59220dde133e8d29702fdb464a8aab832389dd1ce45a2bf362f"
+      "bytes": 24708,
+      "sha256": "9078886861ce048f19ef125f91aba4c3c64d0f4f5fc0081a8272f8aeb3d634e6"
     },
     {
       "path": "case-studies/oni-bench/runs/20261121t222755z.html",
@@ -1700,18 +1715,28 @@
     },
     {
       "path": "case-studies/oni-bench/runs/20261202t071421z.html",
-      "bytes": 65296,
-      "sha256": "9f0c5029b1b770ffe17fac8a571806696431a67f91329d202af7bde596041204"
+      "bytes": 65372,
+      "sha256": "02ea0425e9f983d09f075fa05ceed5c930d271b530bc60b4ec5118b42806ed4c"
+    },
+    {
+      "path": "case-studies/oni-bench/runs/20261203t005855z.html",
+      "bytes": 73831,
+      "sha256": "635f0af3abffbc7fd1cfc2d4ca08b1d5fce6533140fdfa0c598f1bbbc4abd93b"
+    },
+    {
+      "path": "case-studies/oni-bench/runs/20261203t032956z.html",
+      "bytes": 34308,
+      "sha256": "3b0cbdc97017442a5a83be150fb1b7b77c9e4ad232a1a83218fd9c4eb9816b4e"
     },
     {
       "path": "case-studies/oni-bench/runs/index.html",
-      "bytes": 10945,
-      "sha256": "c2a3bab63244bd0e0362a1c23d5666db7fa769a6d5828857982138113b3f9463"
+      "bytes": 11023,
+      "sha256": "283c3111d66b0f5954431b48841e9c772c8e44ac1fda4ef8545aed2b28767e68"
     },
     {
       "path": "case-studies/oni-bench/runs.json",
-      "bytes": 443122,
-      "sha256": "6f08674ffc983d06b405772a77a1d677f90e63fd9fc8557647e30d415d601092"
+      "bytes": 487876,
+      "sha256": "3a4ef2e57d3db93830bae92a2da1da27e6d1af20ad7cbabe48ad49bc55beec13"
     },
     {
       "path": "case-studies/savebench/archive.html",
@@ -1886,7 +1911,7 @@
     {
       "path": "evidence.html",
       "bytes": 8697,
-      "sha256": "5a1be1c24598807f59d04bdeebdee3ff00a07885e4e2054447f509bf3e523b58"
+      "sha256": "737896cf40170f0e6460af3e1563bdc98a8450b3381b36eb80f48f07f8bb286b"
     },
     {
       "path": "how-my-use-of-ai-grew.html",
@@ -1920,8 +1945,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 6286,
-      "sha256": "e4050e11c52c225b7109c3ede90927f9082a5a419c6dfb403783f9617f79e4a5"
+      "bytes": 6655,
+      "sha256": "3bc73931a2a931818b3c1d3fb67b0d67cde00bbed6974b6c2100a6c8a0f512b6"
     },
     {
       "path": "walkthroughs.js",

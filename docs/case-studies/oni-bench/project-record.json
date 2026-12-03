@@ -1,13 +1,13 @@
 {
   "project": "ONI Bench",
-  "as_of": "2026-12-02T13:48:51Z",
+  "as_of": "2026-12-03T13:48:45Z",
   "status_label": "Recorded experiment",
   "summary": "A live-play benchmark: an AI plays Oxygen Not Included one move per turn through a program inside the game, and a milestone counts only when that program reads it from game state.",
   "shown": [
     {
       "asset": "case-studies/oni-bench/runs.json",
       "kind": "Recorded experiment",
-      "data": "11 runs in 26 sittings, from the run host's job reports (ZMS-Labs/oni-bench@oni-relay at e8b44b99d1ccc18635df36b9b63ae5db9e26f16d)"
+      "data": "11 runs in 28 sittings, from the run host's job reports (ZMS-Labs/oni-bench@oni-relay at 2a6357cdf3d33f3940984c474c5d1e573d296daa)"
     }
   ],
   "best_result": {
@@ -39,7 +39,7 @@
   ],
   "limits": [
     "Runs were played on different revisions of the test and with different run limits; no model is ranked.",
-    "5 films of real game footage, cut by a program and published ungraded; films show events, not results.",
+    "7 films of real game footage, cut by a program and published ungraded; films show events, not results.",
     "Proof saves are game files and are not published."
   ],
   "disclaimer": "An independent hobby project, not affiliated with or endorsed by Klei Entertainment. Oxygen Not Included and its artwork belong to their owners."
