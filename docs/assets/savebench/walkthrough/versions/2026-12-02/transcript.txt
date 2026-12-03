@@ -1,0 +1,11 @@
+[0:00] SaveBench, December 2. What the AI models built.
+
+[0:04] Every factory from the 9 AI Marathons that built something on December 2 (Chicago time), plotted at its game coordinates from the run records: 212 buildings. Seven of these runs stopped when the game’s pause step failed. That is a fault on the test side, not the model, so they are not counted.
+
+[0:20] Milestones by turn on test version 4. Claude Opus 5.5 bought 1-2, 1-3 and 1-1, the last at turn 63, and stopped at its declared run limit at turn 75, a score of 3. Gemini 4 Hydrogen bought 1-1 and 1-2 by turn 29 before the game clock ran out, a score of 2. These are pilots: no pair of models is separated yet. This is a timeline, not a ranking.
+
+[0:36] Real game footage of Claude Opus 5.5’s world, filmed from its end save. At turn 21 it noticed that a Miner it had placed sat on stone, not iron. Its own note, verbatim excerpt: “miner_mk1-2 is on STONE not iron! smelter-3 idle. Need iron node miner.”.
+
+[0:55] The script’s sixth Smart Plating try. The bank held every part, and it placed a new Miner on the iron node shown here. Then it stopped on an error while laying the platform, and the world was put back as it was. Phase two still owes all 1,000 Smart Plating.
+
+[1:07] Charts are drawn from run records. The films are real game footage. Satisfactory imagery copyright Coffee Stain Studios.
