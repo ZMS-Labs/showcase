@@ -2,7 +2,7 @@
 
 [0:04] Every factory from the 8 AI Marathons started on November 30 (Chicago time), plotted at its game coordinates from the run records: 166 new buildings. Worlds that continued from an earlier run show those earlier buildings dimmed.
 
-[0:20] Milestones by turn on game mod 0.10.27. GPT-6.2 Sol bought five milestones in each of two runs, buying 2-2 at turn 105 both times. Claude Opus 5.5 bought four; its four evening runs ended at their budget after 100 to 110 turns, and a budget end counts as a result. This is a timeline, not a ranking.
+[0:20] Milestones by turn on game mod 0.10.27. GPT-6.2 Sol bought five milestones in each of two runs, buying 2-2 at turn 105 both times. Claude Opus 5.5 bought four; its four evening runs ended at their declared run limit after 100 to 110 turns, and that end counts as a result. This is a timeline, not a ranking.
 
 [0:36] Real game footage of GPT-6.2 Sol’s world, filmed from its end save at turn 124. Its own note at turn 105, verbatim excerpt: “Pay 2-2 now that all items qualify.”.
 
