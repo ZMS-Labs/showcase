@@ -610,8 +610,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/data.js",
-      "bytes": 400509,
-      "sha256": "58b3c869c52d59fa17583d5fc89160651c07d993d4d1ecbf1305073e35aa5c34"
+      "bytes": 400528,
+      "sha256": "f6b9b65334c01369aecfa282eaea08f5480e0f5ec42e705b82ba1ff5d99fdde8"
     },
     {
       "path": "assets/savebench/walkthrough/init.js",
@@ -620,8 +620,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/progress.css",
-      "bytes": 7847,
-      "sha256": "c72d50ede72912459ee984a7d58528477e8a74a96aab529c4a32c7e2559a88a9"
+      "bytes": 8517,
+      "sha256": "581f7e8b8585915c90607d7229d37d7ff955bd7b6cd88ac0b1af2a95afef5bac"
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-10-27/img/ConstructorMk1.png",
@@ -1435,8 +1435,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-11-30/transcript.txt",
-      "bytes": 1224,
-      "sha256": "c2cb2ab506e8496ef81849779ab0fae7fefd75a2df8bc9840483207f3f0353f6"
+      "bytes": 1232,
+      "sha256": "d2a2ea89638f1844e5774b48db4477559c952c40b6a49e4153907b7afc04ae3b"
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-12-01/film/neon-v38.mp4",
@@ -1715,8 +1715,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 329044,
-      "sha256": "cb0d22456601865b42eed95ce47cb1de7f21ab45bfe3e782b1d3807182a6ce5b"
+      "bytes": 329127,
+      "sha256": "e69a7d9073b351c1c0311bb83ae82137e16079917fbf1e9fde1d07f556cfda13"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1725,8 +1725,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 71369,
-      "sha256": "a4723af3b2f05a1b739ba54578e12c02f647d1449cdaa71b6db23361cf87a9fb"
+      "bytes": 116149,
+      "sha256": "78e57eb4f966780b6d0b2e921aeff8f45f7aeffa9590770d93853e736d3ccc06"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
