@@ -620,8 +620,8 @@
     },
     {
       "path": "assets/savebench/walkthrough/progress.css",
-      "bytes": 7563,
-      "sha256": "f615206963a5d6998a322cf2671781e3a8ac1adbf2247fcab9542f22b90be4ba"
+      "bytes": 7847,
+      "sha256": "c72d50ede72912459ee984a7d58528477e8a74a96aab529c4a32c7e2559a88a9"
     },
     {
       "path": "assets/savebench/walkthrough/versions/2026-10-27/img/ConstructorMk1.png",
@@ -1715,8 +1715,8 @@
     },
     {
       "path": "case-studies/savebench/archive.html",
-      "bytes": 328549,
-      "sha256": "a8a5468ccfa0384567ba9eae98fb025ae49a4e8095e54bf8c530c1b29eda6b20"
+      "bytes": 329044,
+      "sha256": "cb0d22456601865b42eed95ce47cb1de7f21ab45bfe3e782b1d3807182a6ce5b"
     },
     {
       "path": "case-studies/savebench/compare.html",
@@ -1725,8 +1725,8 @@
     },
     {
       "path": "case-studies/savebench/index.html",
-      "bytes": 69633,
-      "sha256": "10967c8408d4aac695ed1d4377bd7696c935a62271a2d2a3181ee45b60b9c6cc"
+      "bytes": 71369,
+      "sha256": "a4723af3b2f05a1b739ba54578e12c02f647d1449cdaa71b6db23361cf87a9fb"
     },
     {
       "path": "case-studies/savebench/interface-study.json",
@@ -1795,8 +1795,8 @@
     },
     {
       "path": "case-studies/savebench/runs/marathons.html",
-      "bytes": 22605,
-      "sha256": "4a57eaa9588b01e679a323945efb711e693856572fbf9bcb145ae495c2c81e2b"
+      "bytes": 23038,
+      "sha256": "c5ea98848ec98c32594df2cc194f8641b91d9951053a3ae42d0557132cd36ad7"
     },
     {
       "path": "case-studies/savebench/runs/neon-marathon-c-20261125T003501Z.html",
