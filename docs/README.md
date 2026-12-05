@@ -1,6 +1,6 @@
 # Source for sternone.net
 
-This folder is the published source of my site at <https://sternone.net/>. Commercial counsel and legal operations. Building at ZMS Labs.
+This folder is the published source of my site at <https://sternone.net/>. Principal Legal Solutions Architect at iManage. Independent work at ZMS Labs, which is not affiliated with iManage.
 
 [Visit the site](https://sternone.net/) or open [index.html](index.html) locally. No build, model account, external font service or application backend is required.
 

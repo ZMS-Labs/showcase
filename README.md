@@ -7,7 +7,7 @@
 
 This repository is the source of my site, [sternone.net](https://sternone.net/).
 
-I joined iManage in November 2026 as a Principal Legal Solutions Architect. ZMS Labs is my independent work and is not affiliated with iManage. For nearly ten years I was the primary in-house lawyer for Dovenmuehle's purchasing-side commercial and technology agreements, and before that I spent seven years as an attorney at Tishler &amp; Wald in commercial financing and litigation. I turn contract terms into decisions a business can act on, and I build the processes that make the next agreement easier.
+I joined iManage in November 2026 as a Principal Legal Solutions Architect. ZMS Labs is my independent work and is not affiliated with iManage. For nearly ten years I was the primary in-house lawyer for Dovenmuehle's purchasing-side commercial and technology agreements, and before that I spent seven years as an attorney at Tishler &amp; Wald in commercial financing and litigation. At Dovenmuehle I turned contract terms into decisions the business could act on, and built the processes that made the next agreement easier.
 
 ZMS Labs is the name I use for my independent projects. AI tools write the code. I decide what each project is for and check what comes back.
 
@@ -24,11 +24,7 @@ ZMS Labs is the name I use for my independent projects. AI tools write the code.
 - [Epistemic Skills](https://sternone.net/case-studies/epistemic-skills/): seventeen public methods that teach AI agents to find the real cause and check their own work. [Source on GitHub](https://github.com/ZMS-Labs/epistemic-skills).
 - [ONI Bench](https://sternone.net/case-studies/oni-bench/): SaveBench's sibling. Can an AI keep a colony alive in Oxygen Not Included, with the running game as the judge? Real game runs are on the record, each with a replay page, a leaderboard that ranks no one on too few runs, and a daily report.
 
-Each project page says what ran and when, what's sample content, and what hasn't been tested yet. The [Sources page](https://sternone.net/evidence.html) has a dated record for every project. These are personal projects; questions and conversations are welcome through [LinkedIn](https://www.linkedin.com/in/zachary-s-21125214/).
-
-### Check one result yourself
-
-When this site was first published, a check found that 14 of its 28 files didn't match the list of what had been checked: the Windows working copy used different line endings from the ones Git stored. The corrected list had no mismatches, and all 28 files on the live site then matched it. To see both results from public Git history, run `python scripts/replay_manifest_case.py` in a full clone. It needs only Python and Git.
+Each project page says what ran and when, what's sample content, and what hasn't been tested yet. The [Sources page](https://sternone.net/evidence.html) has a dated record for every project. These are personal projects. The views here are my own, and nothing in this repository is legal advice. I'm on [LinkedIn](https://www.linkedin.com/in/sternone/).
 
 ## Running and maintaining the site
 
