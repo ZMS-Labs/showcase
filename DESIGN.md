@@ -4,9 +4,9 @@ This file records how the site looks and reads, and why. The current look, "The 
 
 ## Who it's for and what it has to do
 
-The site introduces me to people who might hire me: in-house legal teams and the people they work with. The first screen has to establish commercial counsel with practical judgment and experience improving legal operations. Everything after that should give a reason to keep reading.
+The site introduces me and my independent work to people in law and legal technology. The first screen has to establish my current role, the legal experience behind it, and that ZMS Labs is separate, independent work. Past legal work is told in the past tense; the site offers no legal services or advice. Everything after that should give a reason to keep reading.
 
-Professional work comes first: Dovenmuehle (in-house, 2017 to 2026), then Tishler &amp; Wald (2007 to 2016). Independent work comes second, under the ZMS Labs name, and is kept visibly separate from employer work.
+Professional work comes first: iManage (from November 2026), then Dovenmuehle (in-house, 2017 to 2026), then Tishler &amp; Wald (2007 to 2016). Independent work comes second, under the ZMS Labs name, and is kept visibly separate from employer work.
 
 ## Two settings, one system
 
@@ -24,7 +24,7 @@ Product captures keep each product's own look and are never recolored. Every ima
 
 ## Page anatomy
 
-- **Home:** the name set very large on two lines; the one line ("Commercial counsel and legal operations. Building at ZMS Labs.") shown once, as the lead, with the proposition under it; the three facts (nearly 10 years in-house, 7 years at Tishler &amp; Wald, the $17,487,520.30 claim) as a ledger to the right; the two roles side by side, Dovenmuehle first; the agreements story; the litigation case with the claim set full width and its timeline as one ruled row; ZMS Labs on night with two featured projects (SaveBench and Epistemic Skills) and the two unlinked project summaries as a two-column list; how I work with AI; contact as a full ink band that runs into the footer.
+- **Home:** the name set very large on two lines; the one line ("Principal Legal Solutions Architect at iManage. Independent work at ZMS Labs.") shown once, with the lead under it; the three facts (nearly 10 years in-house, 7 years at Tishler &amp; Wald, the $17,487,520.30 claim) as a ledger to the right; the roles in order, iManage first; the agreements story; the litigation case with the claim set full width and its timeline as one ruled row; ZMS Labs on night with two featured projects (SaveBench and Epistemic Skills) and the two unlinked project summaries as a two-column list; how I work with AI; contact as a full ink band that runs into the footer.
 - **About:** the hero carries my photograph as a plate: a 4:5 print in true color with a hairline edge, hung top right beside the heading with the label "Photo" and the place, and the ledger under it. On narrow screens it follows the lead in reading order. "How this grew" shows the dated records from 2022 to January 2026 as one ruled row, the same form as the litigation timeline. The photo is cropped and resized only, never retouched. The crop leaves out the two people standing closest to me; the crowd behind stays as background, including one spectator seen from behind at lower left.
 - **Professional pages** (`ear.html`): problem, my part, result, then the $17,487,520.30 figure as a full-width numeral with the line that it is a claim defeated, not money recovered, then the sources as a ruled list. One sentence says what the sources establish and what is my own account.
 - **Case pages:** a night hero stacked in one column (crumb, the project's label, a large plain h1, a lead that states the problem and what the project does, the status line, then the strongest real exhibit at full width), a story or walkthrough that a non-engineer can follow, product exhibits, "What went into this work", a short record (what ran and when, the source, what isn't shown yet), a closed "full record" disclosure holding the technical detail, limits, credits and JSON links, then the next project.
@@ -52,7 +52,7 @@ Privacy and claims: the litigation client and the competing creditor are not nam
 - Titles read "Page · Zach Stern"; og:title matches the title and og:description matches the meta description. Every page has an og:image at 1200 by 630 and `summary_large_image`.
 - Status lines: `<p class="status"><a href="evidence.html#status"><b>Label</b></a> · one plain clause</p>`, with the label matching the Evidence table.
 - Retained case-study order: SaveBench, Epistemic Skills, ONI Bench. On the home page these are `.home-project` features, followed by one unlinked line each for Fleet Orchestrator and Poiesis.
-- The header shows the name only; the one line appears once, in each page's own opening. Header navigation: Experience, Work, About, LinkedIn. Footer: Experience, Work, About, How I work with AI tools, Sources and records, LinkedIn. LinkedIn is the only contact route.
+- The header shows the name only; the one line appears once, in each page's own opening. Header navigation: Experience, Work, About, LinkedIn. Footer: Experience, Work, About, How I work with AI tools, Sources and records, LinkedIn. LinkedIn is the only contact route. Every page with the site footer carries the line that ZMS Labs is not affiliated with iManage, that the views are my own and that nothing on the site is legal advice.
 - Walkthroughs keep the `[data-walkthrough]` contract that `walkthroughs.js` and the verifier use. Galleries keep the `.design-view` contract that `site.js` uses.
 
 ## Share cards

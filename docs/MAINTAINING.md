@@ -19,7 +19,6 @@ GitHub Pages publishes `main:/docs` at <https://sternone.net/>; `www.sternone.ne
 | `docs/assets/og/`, `docs/sitemap.xml`, `docs/robots.txt` | Link-preview images and search metadata, maintained per page |
 | `scripts/verify_site.py` | Local link, responsive rendering, image and interaction checks |
 | `scripts/site_manifest.py` | Write or check the payload manifests; also checks for designated private names when the local list is present |
-| `scripts/replay_manifest_case.py` | Replay the site's first publication check from public Git objects |
 | `assets/render_assets.py`, `assets/README.md` | GitHub masthead source, font notice and rebuild instructions |
 
 ## Edit and verify
@@ -52,9 +51,6 @@ The browser check discovers every HTML page and renders it at 1440, 390 and 320 
 
 The retained SaveBench walkthrough records real game footage. It has native controls, no autoplay, text tracks and selectable transcripts. Do not describe recorded play as a live session. Record where new media came from, and inspect both pixels and metadata before replacing any of them. The verifier checks every gallery as well as the product-specific checks it already had.
 
-
-Run `python scripts/replay_manifest_case.py` in a full clone to reproduce the historical Epistemic Skills publication case. This uses public Git objects and requires no network or model. Its 28-file counts describe that historical publication.
-
 After changing site files, run `python scripts/site_manifest.py --write`, inspect the manifest diff, then run `--check`. Update the asset manifest only after reviewing the underlying changed asset. A matching hash shows a file is the one listed; it does not show that the content is right. The manifests exclude only themselves. The favicon `assets/icons/favicon.svg` is part of the published payload and must be declared in the asset manifest.
 
 Inspect changed layouts and labels in a real browser, including at 320px and 390px, and inspect the GitHub README in its light and dark themes. The website's fixed light palette is deliberate. For masthead changes, rebuild the SVGs using the [asset instructions](assets/README.md).
@@ -74,7 +70,6 @@ Preserve included licenses and notices. A new source export needs its own conten
 Automated rewriting passes, such as a prose or style pass run by an AI tool, never edit identity copy without my review, and never touch code blocks, commands or quoted strings. Identity copy is the README introduction, the home page opening, About, each case study's opening and anything written in the first person. An earlier prose pass (pull request #19) curled the quotes in a test command on one of the case pages, so the command failed when pasted into a shell.
 
 Use a pull request, review the exact diff, and run the checks above before merging. After merging, inspect the Pages build and live website: confirm the deployed source revision, navigation, images, controls, and download hash. A merged commit is not by itself proof that deployment succeeded. Keep `main:/docs` as the publishing source unless a separately reviewed change updates both hosting and this guide.
-
 
 ## Organization presentation
 

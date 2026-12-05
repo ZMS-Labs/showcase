@@ -1,6 +1,6 @@
 {
   "recorded_on": "2026-09-19",
-  "kind": "Recorded publication task, reconstructed from public Git objects and the live deployment receipt",
+  "kind": "Recorded publication task, reconstructed from the repository's Git objects and the live deployment receipt",
   "method_used": "Did It Land",
   "task": "Check whether the published showcase matches its intended files",
   "before": {
@@ -19,10 +19,10 @@
     "http_payloads_matching_committed_hashes": 28,
     "date": "2026-09-19"
   },
-  "reproduce": "python scripts/replay_manifest_case.py",
   "limits": [
     "This is one observed task, not a controlled comparison or a claim that the skill caused a performance improvement.",
     "The interactive page explains saved observations; it does not execute an agent.",
-    "The historical counts describe the original publication, not the expanding current site."
+    "The historical counts describe the original publication, not the expanding current site.",
+    "The commits named here are not in the public repository, so this record can't be replayed from it."
   ]
 }
