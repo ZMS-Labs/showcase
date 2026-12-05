@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<title>Zach Stern</title>
-<!-- A Z drawn in two strokes on ink, with the ZMS orange as the one accent. -->
-<rect width="64" height="64" rx="14" fill="#121212"/>
-<path d="M19 20h26L19 44h26" fill="none" stroke="#f6f5f1" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="49" cy="15" r="4" fill="#ffac70"/>
-</svg>
